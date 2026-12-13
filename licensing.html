@@ -223,6 +223,8 @@
 <p>LicenseHub.</p>
 <h2 id="deactivation-history">Deactivation history</h2>
 <p>Every activation, validation, deactivation and update check is written to <code>LicenseValidationLog</code>. Deactivations store the optional reason typed in <code>/space/license/</code>, the staff actor and the IP address, whether the hub call succeeded or failed. <code>/space/license/history/</code> shows the register with action/result filters and pagination, totals for events, deactivations and failures, and the activation records with their environment, last-seen date and active state.</p>
+<h2 id="update-downloads">Update downloads</h2>
+<p><code>Check updates</code> stores the hub answer in <code>LicenseHubSettings.last_update_payload</code> (version, notes, links, channel). The dashboard card shows it and, when a package URL is present, a download button; <code>python manage.py download_license_update</code> does the same from a shell. <code>client.download_update</code> only accepts HTTPS (HTTP is allowed in DEBUG), caps the package at 200 MB, writes <code>updates/zera-update-&lt;version&gt;.zip</code> and records an <code>update_download</code> log entry. It never applies the update - use the release scripts for that. Set <code>ZERA_UPDATE_DIR</code> to move the download directory.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
