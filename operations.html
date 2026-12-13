@@ -239,6 +239,8 @@
 <p>The library supports multi-select: check assets and move them to a folder or delete them in one request. Every asset detail page lists where the asset is referenced (products, projects, posts, banners, settings, ticket attachments, avatars...). That index is rebuilt by <code>python manage.py sync_media_usage</code>, which also runs in the scheduled job; stale rows are removed automatically. Deleting an asset never breaks a page because the references use <code>SET_NULL</code>.</p>
 <h2 id="image-variants">Image variants</h2>
 <p>Images get four widths (160, 400, 1200, 1920) in WebP and JPEG, generated on first request and cached in storage next to the original (local or S3). Templates use <code>srcset</code> so browsers pick the right one. <code>python manage.py generate_media_variants [--format jpg|webp|both] [--force]</code> pre-generates everything, for example after a deploy. Non-images (SVG, PDF, fonts) fall back to the original file.</p>
+<h2 id="saved-views">Saved views</h2>
+<p>Every dashboard list can store the current search and filters as a named view. The bookmark dropdown in the toolbar applies a view, renames it (modal) or deletes it; views are per user and per resource, capped at 30 each. The stored parameters are the query string minus pagination and export flags.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
