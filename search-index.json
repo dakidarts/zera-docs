@@ -1,0 +1,199 @@
+[
+  {
+    "url": "index.html",
+    "title": "Zera documentation",
+    "description": "The manual for Zera.",
+    "group": "Home",
+    "headings": [],
+    "text": "Documentation for the Zera Django storefront, studio and CMS."
+  },
+  {
+    "url": "features.html",
+    "title": "Features",
+    "description": "Everything included in Zera.",
+    "group": "Product",
+    "headings": [],
+    "text": "Content Studio, commerce, payments, services, marketing, operations, languages."
+  },
+  {
+    "url": "overview.html",
+    "title": "Overview",
+    "description": "What Zera is and how the Django platform is arranged.",
+    "group": "Start here",
+    "headings": [
+      "Request flow",
+      "Applications",
+      "Data conventions",
+      "The block system",
+      "Drafts and publishing",
+      "Editions"
+    ],
+    "text": "Architecture Zera is a Django 5.2 application with a mustache-compatible block renderer. The static frontend that shipped in this repository is the design source; every public page is now stored in the database and editable from the Content Studio. Request flow config/urls.py mounts health, webhooks, analytics, the customer area, the shop, catalogue, journal, services, projects, support, the /space/ dashboard and finally the CMS catch-all. LocaleMiddleware selects one of en, fr, es, de, pt, ar (Arabic renders right-to-left). MaintenanceModeMiddleware can answer 503 before anything else. LicenseMiddleware gates a DakidArts edition when no valid license is present. Codester and demo editions skip the gate entirely. DemoModeMiddleware refuses writes on the public demo. RedirectMiddleware honours admin-managed redirects. AnalyticsMiddleware records a first-party page view after the response. Views resolve CMS pages or layouts and render them through apps.cms.rendering . Applications App Responsibility core Site, appearance, commerce and SEO settings; menus; redirects; audit log; sitemaps accounts Custom UUID user, addresses, login telemetry, customer area cms Pages, sections, block registry, mustache renderer, revisions, Content Studio API catalog Categories, tags, products, variants, images, reviews shop Carts, wishlists, discounts, shipping, orders, returns payments Providers, payments, webhook events, Stripe/PayPal/Flutterwave clients services Service catalogue, staff, availability, bookings, booking events projects Studio projects and galleries journal Posts, categories, comments marketing Subscribers, lists, templates, campaigns, Email Studio, providers, sending notifications In-app notifications and preferences banners Schedulable announcements, hero, popup and footer banners support Contact inbox, tickets, threads, canned responses media Media library, thumbnails, local/S3 storage analytics Page views, events, searches, daily metrics licensing LicenseHub client, license state, enforcement middleware dashboard /space/ shell, resource registry, overview, analytics, settings, users, health Data conventions Most models use a UUID4 primary key ( apps.core.models.UUIDModel ) so URLs are opaque and professional. Append-only telemetry ( PageView , AnalyticsEvent , EmailEvent ) uses a compact integer key; random UUID keys would fragment the index at volume. SingletonModel rows are always pk=1 and cached. apps/core/models.py also provides TimeStampedModel and BaseModel . The block system apps/cms/registry.py holds BlockDefinition objects (type, name, category, icon, fields). Fields are typed: text, textarea, html, richtext, image, url, number, boolean, select, color, repeater, group, and the picker types (products, posts, services, projects, categories, pages). The registry is serialised to JSON for the editor inspector and validated server-side on save. A Section stores block_type and a JSON settings object. Rendering: prepare_settings() merges schema defaults, resolves media fields and keeps legacy keys the theme still reads. A builder ( apps/cms/content_builders.py , commerce_builders.py ) can enrich the context with live model data. The theme partial in templates/theme/blocks/<type>.html renders with apps.cms.mustache , a Python port of the original build renderer, including {{> partial}} , {{#each}} , {{#if}} , {{#with}} and {{else}} . Drafts and publishing Page.draft_snapshot holds the unpublished document. Saving in the editor only writes that snapshot; the live Section rows stay untouched. Publishing validates the document, snapshots the previous state into PageRevision , applies the draft and records a published revision. Previews render the draft through render_document() without touching the live page. Editions config/edition.py is compiled by scripts/build_distribution.py : dakidarts : LicenseHub enforcement, LOCKED = True . codester : licensing app pruned, marketplace license applies. demo : licensing pruned, read-only middleware. When LOCKED is true the edition cannot be changed from the environment."
+  },
+  {
+    "url": "installation.html",
+    "title": "Installation",
+    "description": "From clone to a seeded storefront in five commands.",
+    "group": "Start here",
+    "headings": [
+      "Requirements",
+      "Local setup",
+      "Database",
+      "Media",
+      "Static files",
+      "Verify"
+    ],
+    "text": "Installation Requirements Python 3.11 or newer No database server required for a first run (SQLite); PostgreSQL is supported Node 18+ only if you want to rebuild the original static prototype Local setup python3 -m venv .venv source .venv/bin/activate pip install -r requirements.txt cp .env.example .env # edit SECRET_KEY, ALLOWED_HOSTS and the payment keys you need python manage.py migrate python manage.py seed_zera --demo-users --demo python manage.py runserver Open http://127.0.0.1:8000/ and the dashboard at http://127.0.0.1:8000/space/. The seed command is idempotent: it never overwrites rows that already exist. --reset deletes CMS pages and demo catalogue rows first - it is destructive, so only use it on a fresh install. --demo-users creates the four demo accounts ( admin@zera.studio / zera-admin , editor@zera.studio / zera-editor , support@zera.studio / zera-support , customer@zera.studio / zera-customer ). Without it, an admin is created with a printed random password (or ZERA_ADMIN_PASSWORD ). Database SQLite is the default. For PostgreSQL set POSTGRES_DB , POSTGRES_USER , POSTGRES_PASSWORD , POSTGRES_HOST and POSTGRES_PORT ; the settings switch automatically. Media Local media is stored in media/ . To use S3, set AWS_STORAGE_BUCKET_NAME , AWS_S3_REGION_NAME , AWS_ACCESS_KEY_ID , AWS_SECRET_ACCESS_KEY and optionally MEDIA_CDN_DOMAIN (CloudFront). The media library stores thumbnails next to the originals in the same bucket. Static files python manage.py collectstatic --noinput WhiteNoise serves them in production; Nginx can also serve staticfiles/ . Verify python manage.py check python manage.py makemigrations --check --dry-run python manage.py test apps"
+  },
+  {
+    "url": "configuration.html",
+    "title": "Configuration",
+    "description": "Branding, theme, commerce, SEO, email and payments - all in the dashboard.",
+    "group": "Start here",
+    "headings": [
+      "Environment"
+    ],
+    "text": "Configuration Everything the buyer should not have to edit in code lives in the dashboard: Settings \u2192 Identity : site name, wordmark, tagline, description, emails, phone, address, hours, social handles, announcement. Settings \u2192 Appearance : accent and surface colours for both themes, fonts, radius, custom CSS. The CSS variables are injected into every public page. Settings \u2192 Commerce : currency, tax rate, shipping rate, free-shipping threshold, order prefix, low-stock threshold, guest checkout. Settings \u2192 SEO & analytics : title suffix, default description, GA4, GTM, Meta pixel, robots policy. Email providers ( /space/r/email-providers/ ): SMTP, console, SendGrid, Mailgun, Postmark, Amazon SES. The database provider wins at send time; the environment fallback is EMAIL_FALLBACK_BACKEND . Payment providers ( /space/r/payments/ ): Stripe, PayPal, Flutterwave and manual bank transfer. Secret keys are encrypted at rest with a key derived from SECRET_KEY . Banners ( /space/r/banners/ ): announcement, hero, popup, footer, checkout and account placements with a scheduling window. Menus ( /space/r/menus/ ): header, mobile, footer columns, account and legal menus. License ( /space/license/ , DakidArts edition only): LicenseHub URL, product key, offline grace and activation. Environment Variable Purpose SECRET_KEY Required in production DEBUG 0 in production ALLOWED_HOSTS Comma separated CSRF_TRUSTED_ORIGINS Comma separated full origins SITE_URL Absolute URL used in emails ZERA_EDITION Ignored by locked builds LICENSE_ENFORCEMENT Ignored by locked builds POSTGRES_* Optional PostgreSQL AWS_* , MEDIA_CDN_DOMAIN Optional S3/CloudFront EMAIL_FALLBACK_BACKEND Backend used when no database provider is active TIME_ZONE Defaults to UTC Secrets entered in the dashboard are encrypted at rest. SECRET_KEY must stay stable or those values cannot be decrypted."
+  },
+  {
+    "url": "content-studio.html",
+    "title": "Content Studio",
+    "description": "The WYSIWYG page and layout editor.",
+    "group": "Product",
+    "headings": [
+      "Surfaces",
+      "Editor anatomy",
+      "Draft, publish and history",
+      "Reusable content",
+      "Keyboard shortcuts",
+      "Media"
+    ],
+    "text": "Content Studio The Content Studio at /space/content/ is the WYSIWYG page builder. It behaves like a theme editor: sections are added, reordered and configured while a live preview of the real page updates beside the form. Surfaces Pages - ordinary public pages (home, about, contact, FAQ, legal, shop, cart, checkout, account, auth, search, 404...). Layouts - one layout per dynamic family (product detail, product category, product tag, post detail, journal category/tag, service detail/category/tag, project detail/category/tag). Every object in that family renders through the same layout with its own data. Editor anatomy Topbar : back, page name and status, desktop/tablet/mobile preview, undo and redo, save state, history, page settings, preview in a new tab, more actions (view live, discard draft, delete), publish. Left rail : the section stack. Drag to reorder, or use the row actions to hide, duplicate or delete. \"Add\" opens the block library, searchable and grouped by category. Centre : the live preview iframe. The preview is the real public page, rendered from the draft. Click a section in the preview to select it in the rail. Links and forms are disabled inside the preview. Right rail : the inspector. Fields are generated from the block schema and grouped into Content / Style / Advanced tabs. Supported field types: text, textarea, HTML, rich text, image (media library), URL, number, boolean, select, colour, repeater (nested fields, add/remove/reorder), group and content pickers for products, posts, services, projects, categories and pages. Draft, publish and history Every change autosaves into the page draft 1.3 seconds after you stop typing. The public site never sees a draft. Publish validates the document, stores the previous live state as a revision, applies the draft and records a published revision. History lists revisions and can restore any of them into the draft (never directly live). Discard draft returns to the published version. Reusable content Section settings can be saved and reused, pages can be duplicated, and layouts give every product or post the same editorial treatment without duplicating work. Page settings (title, slug, SEO title and description) live in the Settings drawer. Keyboard shortcuts Keys Action Cmd/Ctrl + S Save now Cmd/Ctrl + Z Undo Shift + Cmd/Ctrl + Z Redo Esc Close a modal or drawer Media Image fields open the media library. Upload images, PDFs, video, audio or fonts (25 MB each); thumbnails are generated automatically. The same library feeds products, posts, projects and the Email Studio."
+  },
+  {
+    "url": "commerce.html",
+    "title": "Commerce",
+    "description": "Catalogue, carts, checkout, orders, payments and reviews.",
+    "group": "Product",
+    "headings": [
+      "Catalogue",
+      "Cart and wishlist",
+      "Checkout",
+      "Orders",
+      "Payments",
+      "Reviews"
+    ],
+    "text": "Commerce Catalogue Products carry title, slug, category, tags, price and compare-at price, short and rich descriptions, details, materials, care, badge, stock, SEO fields, gallery images, variants (size/colour/stock/SKU) and moderated reviews. Categories and tags are shared taxonomy rows; product tags, journal tags, service tags and project tags are separated by kind. Cart and wishlist Carts are database rows keyed by session (guests) or user (signed in) and are merged at login. The header drawer, the cart page and the toast messages all read the same JSON summary from /cart/summary/ . Wishlists work the same way; guests keep theirs in the session until login. Discount codes support percentage, fixed amount and free shipping, with minimum spend, date windows and usage limits. Checkout The checkout page validates contact, shipping address, delivery method and payment provider. The order is created in a transaction with item snapshots, stock decrement, discount usage, an order event and a confirmation email. The cart is marked converted and a fresh one starts. The chosen provider starts its payment flow and redirects. Guest checkout is on by default; signed-in customers get their saved address prefilled. Orders Order keeps money totals, payment and fulfilment status, address snapshots, tracking, notes and a full event timeline. Staff can mark paid, fulfil, complete, cancel, add tracking, record a refund and write internal notes from /space/orders/<uuid>/ . Payments Provider Flow Stripe Checkout Session, then checkout.session.completed / payment_intent.succeeded webhooks PayPal Orders v2 approve link, capture webhook, signature verified with PayPal's verification API Flutterwave v4 OAuth client-credentials token, /charges , HMAC flutterwave-signature webhook Manual Order recorded, bank instructions on the success page Every webhook is stored in WebhookEvent with a unique provider/event id, so a retried delivery is processed once. Refunds update the order and create a refund Payment . Reviews Customers submit reviews from the product page; they enter pending and appear once approved in /space/r/reviews/ . The product rating is recalculated from approved reviews."
+  },
+  {
+    "url": "services.html",
+    "title": "Services & bookings",
+    "description": "The studio service catalogue and booking workbench.",
+    "group": "Product",
+    "headings": [
+      "Catalogue",
+      "Public flow",
+      "Workbench"
+    ],
+    "text": "Services and bookings Catalogue Services have a category, tags, icon, price label, duration, image, excerpt, rich description, what is included, the process and booking options (enabled, deposit). Staff members can be linked to services and assigned to bookings. Public flow /services/ lists active services. /services/<slug>/ shows the service and a booking request form. Category and tag archives reuse the service layout. Submitting the form creates a Booking ( requested ) with a BK-YYYY-00001 number, emails the customer a receipt and notifies the studio. Workbench /space/bookings/ lists every request with status filters. The detail page ( /space/bookings/<uuid>/ ) is the workbench: customer and preferred date/time, pipeline status (requested, confirmed, scheduled, in progress, completed, cancelled, no show), staff assignment, internal notes, a full event timeline. Availability rules (weekday windows, slot length, per service or staff) and blackout dates are managed in the database and ready for a calendar surface."
+  },
+  {
+    "url": "marketing.html",
+    "title": "Marketing & Email Studio",
+    "description": "Newsletter, block composer, campaigns and providers.",
+    "group": "Product",
+    "headings": [
+      "Subscribers",
+      "Email Studio",
+      "Campaigns",
+      "Providers",
+      "Tracking routes"
+    ],
+    "text": "Marketing and Email Studio Subscribers Signups go through a double opt-in: subscribe stores the address as pending , emails a signed confirmation link and only marks it confirmed when the link is opened. Unsubscribing marks the subscriber and adds a suppression so the address is never mailed again. Lists group subscribers; sources record where they came from. Email Studio /space/marketing/email/ is the block composer for templates and campaigns: heading, text, button, image, quote, divider and spacer blocks, per-block fields in the right rail, live preview of the real table-based email HTML, subject, preheader and (for campaigns) audience, list and schedule, autosave through the JSON API. Campaigns Send test delivers one email to any address. Send campaign renders the blocks per subscriber, rewrites links through the click tracker, appends an open pixel and records a CampaignRecipient with a unique token. Stats (sent, opens, clicks, bounces, unsubscribes) update as the tracking endpoints are hit. The same content can be scheduled; python manage.py send_campaigns is the hook for a cron job on the VPS. Providers EmailProvider rows configure SMTP or an HTTP provider (SendGrid, Mailgun, Postmark, SES). The custom ZeraEmailBackend picks the enabled/default provider at send time and falls back to EMAIL_FALLBACK_BACKEND . Every send is logged in EmailLog with its status. Tracking routes Route Purpose /t/open/<token>/ 1x1 open pixel /t/click/<token>/ Signed click redirect /newsletter/confirm/<token>/ Double opt-in confirmation /newsletter/unsubscribe/<token>/ Unsubscribe and suppression"
+  },
+  {
+    "url": "operations.html",
+    "title": "Operations",
+    "description": "Support, banners, notifications, media and analytics.",
+    "group": "Product",
+    "headings": [
+      "Support",
+      "Banners",
+      "Notifications",
+      "Media library",
+      "Analytics",
+      "Settings and health"
+    ],
+    "text": "Operations Support The public contact form writes a ContactMessage (new, read, replied, archived, spam) in /space/r/contact-messages/ . Tickets ( /space/tickets/<uuid>/ ) keep a thread of public replies and internal notes, priority, status, assignee, a linked order and canned responses. Public replies are emailed to the requester. Staff receive in-app notifications for new messages, tickets, orders and bookings. Banners Schedulable banners with placements: announcement bar, home hero, popup, footer, checkout and account. Popups are dismissible and remember the choice. Impressions and clicks are stored per banner. Notifications Notification rows power the dashboard bell and the customer account area. NotificationPreference stores per-user channel choices. The notify() helper is the single entry point used by every app. Media library /space/media/ stores images, documents, video, audio and fonts. Uploads are validated (25 MB, allowlist), metadata and dimensions are read with Pillow and thumbnails are generated on demand. Storage is local filesystem by default, or S3 with an optional CloudFront domain. Analytics First-party only, no third-party scripts required: every public GET is recorded as a PageView (path, referrer, hashed IP, session, user, status, duration, language, bot filtering), named events ( add_to_cart , view_item , order_placed ...) are stored in AnalyticsEvent and can be posted by the frontend to /analytics/event/ , searches are logged in SearchQuery , the dashboard charts traffic, top pages, referrers, searches and conversion. IP addresses are hashed with ANALYTICS_HASH_SALT ; raw addresses are never stored. Settings and health /space/settings/ edits identity, appearance, commerce and SEO. /space/health/ checks the database, cache, media storage, edition, license state and debug flag. /health/ is the JSON probe used by the deployment kit."
+  },
+  {
+    "url": "i18n.html",
+    "title": "Languages",
+    "description": "Six locales including Arabic RTL, with hand-written translations.",
+    "group": "Product",
+    "headings": [
+      "Rules",
+      "Workflow",
+      "Switching"
+    ],
+    "text": "Internationalisation Zera ships six locales: **English, French, Spanish, German, Portuguese and Arabic**. Arabic is right-to-left: <html dir=\"rtl\"> is set automatically and static/css/zera-site.css plus the dashboard CSS contain RTL adjustments. Rules Every human-facing string in Python and Django templates uses gettext ( gettext_lazy / {% trans %} ). Translations are written by hand by the Zera team. No machine translation, no third-party translation API - they are slow, unreliable and not acceptable for this product. This rule applies to every future string. Content (product titles, page copy, posts) is content, not UI: it is edited in the dashboard. Pages carry a locale field, so a French page can live next to the English original. Workflow python manage.py makemessages -l fr -l es -l de -l pt -l ar # edit locale/<code>/LC_MESSAGES/django.po by hand python manage.py compilemessages scripts/fill_translations.py plus scripts/translations/<code>.py hold the hand-written catalogue for the core UI and are the template for extending it. Never overwrite an existing translation with a machine one. Switching The header and dashboard topbar list the languages. GET /i18n/<code>/ sets the zera_language cookie and redirects back, so no POST form is needed. The Django session, cookie and LocaleMiddleware do the rest."
+  },
+  {
+    "url": "deployment.html",
+    "title": "Deployment",
+    "description": "Production, the public demo and the docs host.",
+    "group": "Ship and operate",
+    "headings": [
+      "Generic production",
+      "Public demo (DakidArts VPS)",
+      "Documentation site",
+      "Backups"
+    ],
+    "text": "Deployment Generic production python manage.py migrate python manage.py collectstatic --noinput gunicorn config.wsgi:application --bind 127.0.0.1:8010 deploy/ contains a systemd unit, an Nginx server block, release.sh and healthcheck.sh . Set DJANGO_SETTINGS_MODULE=config.settings.production . Public demo (DakidArts VPS) Setting Value Path /home/dakid/djapps/zera Gunicorn 127.0.0.1:8055 systemd zera-demo URL https://demo-zera.dakidarts.com Settings config.settings.demo (read-only) cd ~/djapps/zera ./deploy/demo/prepare.sh cp deploy/demo/generated/demo.env .env .venv/bin/python manage.py migrate .venv/bin/python manage.py seed_zera --demo-users --demo .venv/bin/python manage.py collectstatic --noinput sudo cp deploy/demo/generated/zera-demo.service /etc/systemd/system/ sudo systemctl daemon-reload && sudo systemctl enable --now zera-demo Then install the bootstrap Nginx config, run Certbot for demo-zera.dakidarts.com , and replace it with the generated TLS config. See deploy/demo/README.md . Documentation site documentations/ is a static site (its own git repository) served by Nginx at https://zera.dakidarts.com. Use deploy/nginx-docs.conf as the server block and point root at the checked-out docs directory. Cloudflare Pages works too: no build step, publish the repository root. Backups Back up the database, media/ , .env and SECRET_KEY . Media can be large, so S3 + versioning is recommended. The product ships SQLite by default; for a busy store use PostgreSQL."
+  },
+  {
+    "url": "licensing.html",
+    "title": "Licensing",
+    "description": "LicenseHub activation and enforcement.",
+    "group": "Ship and operate",
+    "headings": [
+      "Enforcement",
+      "What cannot be enforced"
+    ],
+    "text": "Licensing DakidArts editions are licensed through LicenseHub at https://dakidarts.com . The contract is /api/licensing/v1/ : Endpoint Purpose activate/ Bind a key to this installation, return a signed certificate verify/ Re-check the key without changing seats heartbeat/ Renew the runtime lease deactivate/ Release the seat updates/check/ Entitled releases Certificates are dklh1.<payload>.<signature> and are verified locally with Ed25519. A valid license needs status active/trial, a successful validation and a domain match. If the hub is unreachable, a grace window ( allow_offline_grace_days , default 7) keeps the site available - a network blip must never take a store offline. Enforcement config/edition.py is compiled by the distribution builder. A shipped DakidArts build is LOCKED = True , so ZERA_EDITION and LICENSE_ENFORCEMENT from the environment are ignored. The license middleware runs on every request. Unsafe methods outside the allowlist return HTTP 402 when unlicensed; /space/ redirects to /space/license/ . Any exception during the check fails closed. The activation page is at /space/license/ ; staff can activate, validate, deactivate and check updates. Management commands: validate_license , check_license_updates . Codester and demo builds have the licensing app physically removed by scripts/build_distribution.py , and the archive is scanned to prove no licensing reference survived. The Codester marketplace license applies there. The public demo is a read-only preview. What cannot be enforced A buyer has the source. Enforcement prevents accidental or installer-level bypass; it is not DRM. Revocation can block new activations, heartbeats and update downloads, but cannot stop an offline perpetual installation that has already been activated. That is a contractual matter, as documented by LicenseHub."
+  },
+  {
+    "url": "distribution.html",
+    "title": "Distribution",
+    "description": "The three editions and how archives are built and verified.",
+    "group": "Ship and operate",
+    "headings": [
+      "What the builder does",
+      "Release checklist"
+    ],
+    "text": "Distribution Three archives are produced by scripts/build_distribution.py : Edition Licensing Intended use dakidarts LicenseHub enforced, marker locked Direct sale on dakidarts.com codester Licensing app pruned, marketplace license Codester sale demo Licensing pruned, read-only middleware Public preview at demo-zera.dakidarts.com python scripts/build_distribution.py # all three python scripts/build_distribution.py --only codester python scripts/verify_archives.py # boots + migrates every archive python scripts/verify_archives.py --tests # also runs cms/shop tests Output: dist/zera-<edition>-<version>.zip . What the builder does Stages a clean copy (no .git , database, media, staticfiles, docs site, deploy/demo, generated artefacts or the static prototype). Rewrites config/edition.py with the edition and LOCKED = True , and EDITION.txt . For codester/demo: deletes apps/licensing , the license templates and commands, removes it from apps/middleware/context processors/URLs/navigation, prunes licensing strings from the gettext catalogues and recompiles them. Writes RELEASE.txt (product, edition, version, build time). Scans the staged tree: personal paths, secret patterns and - for codester/demo - any surviving licensing reference. The build fails on a hit. Release checklist [ ] python manage.py test apps passes [ ] python manage.py makemigrations --check --dry-run is clean [ ] The documentation site has fresh screenshots [ ] scripts/build_distribution.py and scripts/verify_archives.py --tests pass [ ] The demo has been redeployed and checked at https://demo-zera.dakidarts.com"
+  },
+  {
+    "url": "testing.html",
+    "title": "Testing & QA",
+    "description": "The suite and the browser checklist.",
+    "group": "Ship and operate",
+    "headings": [
+      "Browser QA checklist"
+    ],
+    "text": "Testing python manage.py check python manage.py makemigrations --check --dry-run python manage.py test apps The suite covers the CMS mustache renderer and registry, document validation, draft/publish cycles, editor permissions, cart and checkout, manual orders, Stripe/Flutterwave webhooks and idempotency, license gating and grace periods, certificate verification, auth and registration, addresses, newsletter double opt-in, contact forms, analytics middleware, bookings, projects and the dashboard role gates. Browser QA checklist 360 / 768 / 1200 / 1440 widths Light and dark themes on both the storefront and the dashboard Keyboard focus on the header, forms, editor and drawers The Content Studio: add, reorder, edit, hide, duplicate and delete a section; save, preview, publish, restore a revision and discard a draft Cart, wishlist, checkout (manual provider), order tracking and review form Arabic: right-to-left layout on public pages and dashboard No console errors The demo and docs screenshots are captured from a seeded install, so the test data should always be reproducible with seed_zera --demo-users --demo ."
+  },
+  {
+    "url": "reference.html",
+    "title": "Reference",
+    "description": "Environment, commands, routes and webhooks.",
+    "group": "Reference",
+    "headings": [
+      "Environment variables",
+      "Commands",
+      "Public routes",
+      "Webhooks"
+    ],
+    "text": "Environment variables Variable Purpose SECRET_KEY Required in production; encrypts provider secrets DEBUG 0 in production ALLOWED_HOSTS Comma separated host names CSRF_TRUSTED_ORIGINS Full origins for forms behind TLS SITE_URL Absolute URL used in emails and tracking links POSTGRES_* Switch from SQLite to PostgreSQL AWS_STORAGE_BUCKET_NAME Enable S3 media storage MEDIA_CDN_DOMAIN CloudFront domain for media EMAIL_FALLBACK_BACKEND Used when no database provider is active Commands python manage.py migrate python manage.py seed_zera --demo-users --demo python manage.py collectstatic --noinput python manage.py test apps python manage.py validate_license python manage.py check_license_updates python manage.py send_campaigns Public routes Route Purpose / CMS home page /shop/ , /shop/category/<slug>/ , /shop/tag/<slug>/ Catalogue /product/<slug>/ Product detail /journal/ , /journal/<slug>/ Editorial /services/ , /services/<slug>/ Studio services /projects/ , /projects/<slug>/ Projects /cart/ , /checkout/ , /wishlist/ Commerce /account/ , /login/ , /register/ Customer area /order-tracking/ Order lookup /contact/ , /search/ Contact and search /space/ Staff dashboard /space/content/ Content Studio /space/license/ License (DakidArts edition) /health/ JSON health probe Webhooks Provider Route Stripe /webhooks/stripe/ PayPal /webhooks/paypal/ Flutterwave /webhooks/flutterwave/ Each delivery is stored once in WebhookEvent and processed idempotently."
+  }
+]

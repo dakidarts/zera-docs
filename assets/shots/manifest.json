@@ -1,0 +1,248 @@
+[
+  {
+    "file": "storefront-home.jpg",
+    "title": "The storefront",
+    "caption": "A CMS page rendered from sections: hero, categories, product rails, editorial, testimonials and the journal.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-shop.jpg",
+    "title": "Shop",
+    "caption": "Filters, toolbar, product grid and pagination, all live from the catalogue.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-product.jpg",
+    "title": "Product detail",
+    "caption": "Gallery, options, purchase panel, reviews, size guide and related pieces.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-journal.jpg",
+    "title": "The journal",
+    "caption": "Featured story, post grid, categories, tags and the newsletter.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-post.jpg",
+    "title": "Post detail",
+    "caption": "Editorial article layout with prose, tags, author, previous/next and related posts.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-services.jpg",
+    "title": "Services",
+    "caption": "The service catalogue with process and a studio CTA.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-service.jpg",
+    "title": "Service detail",
+    "caption": "Overview, inclusions, process and a real booking request form.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-projects.jpg",
+    "title": "Projects",
+    "caption": "Filter chips and the project grid.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-project.jpg",
+    "title": "Project detail",
+    "caption": "Hero, gallery, role and related projects.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-about.jpg",
+    "title": "About",
+    "caption": "The studio story, values and editorial sections.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-contact.jpg",
+    "title": "Contact",
+    "caption": "The contact form writes straight into the support inbox.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-faq.jpg",
+    "title": "FAQ",
+    "caption": "Grouped questions with a sticky side navigation.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-search.jpg",
+    "title": "Search",
+    "caption": "Global search across products, stories, services, projects and pages.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-tracking.jpg",
+    "title": "Order tracking",
+    "caption": "Look an order up by number and email.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-login.jpg",
+    "title": "Sign in",
+    "caption": "Split auth screen with social providers when configured.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-cart.jpg",
+    "title": "Cart",
+    "caption": "Live quantities, coupon form and the order summary.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-checkout.jpg",
+    "title": "Checkout",
+    "caption": "Contact, shipping, delivery and payment in one real form.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-home-dark.jpg",
+    "title": "Dark mode",
+    "caption": "Light and dark are equals across the storefront.",
+    "group": "Storefront"
+  },
+  {
+    "file": "storefront-mobile.jpg",
+    "title": "Mobile",
+    "caption": "The storefront at 390px.",
+    "group": "Storefront"
+  },
+  {
+    "file": "studio-dashboard.jpg",
+    "title": "Dashboard overview",
+    "caption": "Revenue, orders and the health of the whole studio at a glance.",
+    "group": "Zera Studio"
+  },
+  {
+    "file": "studio-analytics.jpg",
+    "title": "Analytics",
+    "caption": "First-party traffic, visitors, conversion, top pages, referrers and searches.",
+    "group": "Zera Studio"
+  },
+  {
+    "file": "studio-pages.jpg",
+    "title": "Pages",
+    "caption": "Every public page, with its route, section count, locale and status.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-layouts.jpg",
+    "title": "Layouts",
+    "caption": "One layout per dynamic family, shared by every product, post, service or project.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-editor.jpg",
+    "title": "The Content Studio",
+    "caption": "Left: sections. Centre: the real page preview. Right: the schema-driven inspector.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-editor-layout.jpg",
+    "title": "Editing a layout",
+    "caption": "Layouts bind the current object at render time, so one design serves every product.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-media.jpg",
+    "title": "Media library",
+    "caption": "Images, documents and fonts with thumbnails, metadata and copy-URL actions.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-products.jpg",
+    "title": "Products",
+    "caption": "Thumbnails, price, stock, status and pagination.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-product-form.jpg",
+    "title": "Product editor",
+    "caption": "Every catalogue field, variants, images and SEO in one form.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-orders.jpg",
+    "title": "Orders",
+    "caption": "Payment, fulfilment and status at a glance.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-order.jpg",
+    "title": "Order workbench",
+    "caption": "Items, timeline, tracking, payments, refunds and internal notes.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-bookings.jpg",
+    "title": "Bookings",
+    "caption": "Every studio request with its pipeline status.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-booking.jpg",
+    "title": "Booking workbench",
+    "caption": "Customer, preferred slot, staff assignment and the event timeline.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-ticket.jpg",
+    "title": "Support ticket",
+    "caption": "The conversation, public replies and internal notes.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-email-studio.jpg",
+    "title": "Email Studio",
+    "caption": "Templates and campaigns with a block composer.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-email-editor.jpg",
+    "title": "Email composer",
+    "caption": "Blocks on the left, live email preview in the middle, fields on the right.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-subscribers.jpg",
+    "title": "Subscribers",
+    "caption": "The double opt-in audience and its sources.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-settings.jpg",
+    "title": "Settings",
+    "caption": "Identity, appearance, commerce and SEO, grouped in tabs.",
+    "group": "Operations"
+  },
+  {
+    "file": "studio-license.jpg",
+    "title": "License",
+    "caption": "Activation, validation, offline grace and LicenseHub settings (DakidArts edition).",
+    "group": "Operations"
+  },
+  {
+    "file": "studio-users.jpg",
+    "title": "Users & roles",
+    "caption": "Staff and customers with role, status and last seen.",
+    "group": "Operations"
+  },
+  {
+    "file": "studio-webhooks.jpg",
+    "title": "Webhook events",
+    "caption": "Every provider delivery with processing status and errors.",
+    "group": "Operations"
+  },
+  {
+    "file": "studio-dashboard-dark.jpg",
+    "title": "Studio dark mode",
+    "caption": "The dashboard in dark mode.",
+    "group": "Zera Studio"
+  }
+]
