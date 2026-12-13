@@ -241,6 +241,8 @@
 <h2 id="block-level-translations">Block-level translations</h2>
 <p>The language selector in the editor topbar switches the inspector between the page's base language and any of the six locales. Editing in another language writes an override into <code>Section.translations[locale]</code> instead of the base <code>settings</code>:</p>
 <ul><li>Untranslated fields fall back to the base value.</li><li>Overrides are stored per field and validated like normal settings (HTML sanitised, unknown blocks rejected).</li><li>Repeaters and pickers clone the base value on first edit, then edit the copy.</li><li>The public renderer merges <code>translations[current_language]</code> over <code>settings</code> at render time.</li><li>Translated sections show a translate icon in the section rail.</li></ul>
+<h2 id="regions-and-paths">Regions and paths</h2>
+<ul><li><strong>Regions</strong> - every section belongs to a region: <code>main</code>, <code>aside</code> or <code>footer</code>. The rail has region tabs with counts, the section toolbar can move a section between regions, and the public page composes each region into its own wrapper (aside and footer render after the main content).</li><li><strong>Paths &amp; redirects</strong> - the page settings drawer lists every redirect that points at the page, lets you add an old path and delete redirects. Changing a page slug and publishing automatically creates a permanent 301 from the old path to the new one, and the redirect middleware serves it.</li></ul>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
