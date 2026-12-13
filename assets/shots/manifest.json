@@ -222,6 +222,24 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-banner.jpg",
+    "title": "Banner editor",
+    "caption": "The real banner, click-through stats, events and placement settings.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-project.jpg",
+    "title": "Project workbench",
+    "caption": "Gallery, services, featured flag and the full project form.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-comments.jpg",
+    "title": "Comments",
+    "caption": "Journal comments waiting for moderation.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-booking.jpg",
     "title": "Booking workbench",
     "caption": "Customer, preferred slot, staff assignment and the event timeline.",
