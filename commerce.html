@@ -222,8 +222,11 @@
 <h2 id="payments">Payments</h2>
 <div class="table-wrap"><table><thead><tr><th>Provider</th><th>Flow</th></tr></thead><tbody><tr><td>Stripe</td><td>Checkout Session, then <code>checkout.session.completed</code> / <code>payment_intent.succeeded</code> webhooks</td></tr><tr><td>PayPal</td><td>Orders v2 approve link, capture webhook, signature verified with PayPal's verification API</td></tr><tr><td>Flutterwave v4</td><td>OAuth client-credentials token, <code>/charges</code>, HMAC <code>flutterwave-signature</code> webhook</td></tr><tr><td>Manual</td><td>Order recorded, bank instructions on the success page</td></tr></tbody></table></div>
 <p>Every webhook is stored in <code>WebhookEvent</code> with a unique provider/event id, so a</p>
-<p>retried delivery is processed once. Refunds update the order and create a refund</p>
-<p><code>Payment</code>.</p>
+<p>retried delivery is processed once. Refunds are sent through the provider that</p>
+<p>took the payment (Stripe payment intent, PayPal capture, Flutterwave charge)</p>
+<p>from the order workbench; offline payments can be recorded manually instead. A</p>
+<p>refused API call changes nothing, and a successful one updates the order totals</p>
+<p>and creates a refund <code>Payment</code>.</p>
 <h2 id="reviews">Reviews</h2>
 <p>Customers submit reviews from the product page; they enter <code>pending</code> and appear</p>
 <p>once approved in <code>/space/r/reviews/</code>. The product rating is recalculated from</p>
