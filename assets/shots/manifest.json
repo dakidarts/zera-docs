@@ -192,6 +192,12 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-reconciliation.jpg",
+    "title": "Payment reconciliation",
+    "caption": "Orders compared with their payment and webhook records per provider.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-orders.jpg",
     "title": "Orders",
     "caption": "Payment, fulfilment and status at a glance.",
