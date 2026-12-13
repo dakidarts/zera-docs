@@ -264,6 +264,30 @@
     "group": "Marketing"
   },
   {
+    "file": "studio-campaign.jpg",
+    "title": "Campaign analytics",
+    "caption": "Sends, opens, clicks, recipients and tracking events.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-import.jpg",
+    "title": "Subscriber import",
+    "caption": "CSV import with list targeting, status and a dry-run preview.",
+    "group": "Marketing"
+  },
+  {
+    "file": "account-notification-prefs.jpg",
+    "title": "Notification preferences",
+    "caption": "Channels and digest frequency for the customer.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-collections.jpg",
+    "title": "Collections",
+    "caption": "Curated edits that cut across categories.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-email-editor.jpg",
     "title": "Email composer",
     "caption": "Blocks on the left, live email preview in the middle, fields on the right.",

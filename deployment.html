@@ -224,6 +224,8 @@ sudo systemctl daemon-reload &amp;&amp; sudo systemctl enable --now zera-demo</c
 <p>Back up the database, <code>media/</code>, <code>.env</code> and <code>SECRET_KEY</code>. Media can be large, so</p>
 <p>S3 + versioning is recommended. The product ships SQLite by default; for a busy</p>
 <p>store use PostgreSQL.</p>
+<h2 id="scheduled-jobs-and-backups">Scheduled jobs and backups</h2>
+<p>Install <code>deploy/zera-scheduler.service</code> and <code>deploy/zera-scheduler.timer</code> (every 15 minutes) to run campaigns, analytics rollups, notification digests and the license heartbeat. Run <code>python manage.py create_backup --keep 7</code> from cron or a systemd timer and copy the <code>backups/</code> directory off the server. Back up the database, media, <code>.env</code> and <code>SECRET_KEY</code>; without the key, encrypted provider secrets cannot be recovered.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
