@@ -156,6 +156,12 @@
     "group": "Content Studio"
   },
   {
+    "file": "studio-media-detail.jpg",
+    "title": "Media detail",
+    "caption": "Metadata, folders, usage index and delete actions for one asset.",
+    "group": "Content Studio"
+  },
+  {
     "file": "studio-media.jpg",
     "title": "Media library",
     "caption": "Images, documents and fonts with thumbnails, metadata and copy-URL actions.",
