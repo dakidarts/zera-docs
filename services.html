@@ -212,6 +212,8 @@
 <p><code>/space/staff/calendar/</code> shows one staff member's month: their assigned</p>
 <p>bookings, the weekday availability windows and any blackout dates, plus an</p>
 <p>"undated" queue. The studio-wide view is <code>/space/bookings/calendar/</code>.</p>
+<h2 id="deposits">Deposits</h2>
+<p>When a service requires a deposit, requesting a booking creates a deposit order (one line, the deposit amount) and redirects to a secure page at <code>/services/bookings/&lt;token&gt;/deposit/</code> - the token is generated per booking, so the page cannot be guessed. The customer picks any enabled payment provider (Stripe, PayPal, Flutterwave or bank transfer) and pays through the same clients as the shop. The booking stores the linked order and payment status; when the order is marked paid (webhook or staff), the booking is marked paid with an event. The booking workbench shows the deposit order number and its status.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
