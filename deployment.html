@@ -200,8 +200,11 @@ gunicorn config.wsgi:application --bind 127.0.0.1:8010</code></pre>
 <p><code>deploy/</code> contains a systemd unit, an Nginx server block, <code>release.sh</code> and</p>
 <p><code>healthcheck.sh</code>. Set <code>DJANGO_SETTINGS_MODULE=config.settings.production</code>.</p>
 <h2 id="public-demo-dakidarts-vps">Public demo (DakidArts VPS)</h2>
-<div class="table-wrap"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr><td>Path</td><td><code>/home/dakid/djapps/zera</code></td></tr><tr><td>Gunicorn</td><td><code>127.0.0.1:8055</code></td></tr><tr><td>systemd</td><td><code>zera-demo</code></td></tr><tr><td>URL</td><td>https://demo-zera.dakidarts.com</td></tr><tr><td>Settings</td><td><code>config.settings.demo</code> (read-only)</td></tr></tbody></table></div>
-<pre><code class="language-bash">cd ~/djapps/zera
+<p>The read-only demo is deployed on the DakidArts VPS at</p>
+<p>https://demo-zera.dakidarts.com behind Nginx, with Gunicorn on a loopback port</p>
+<p>and its own systemd unit. The renderer of the deployment files lives in</p>
+<p><code>deploy/demo/</code> (<code>prepare.sh</code> writes the unit, Nginx configs and <code>.env</code>).</p>
+<pre><code class="language-bash">cd &lt;deploy path&gt;
 ./deploy/demo/prepare.sh
 cp deploy/demo/generated/demo.env .env
 .venv/bin/python manage.py migrate
