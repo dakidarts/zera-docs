@@ -54,6 +54,12 @@
     "group": "Storefront"
   },
   {
+    "file": "storefront-collections.jpg",
+    "title": "Collections",
+    "caption": "Curated edits that cut across categories, each with its own archive.",
+    "group": "Storefront"
+  },
+  {
     "file": "storefront-about.jpg",
     "title": "About",
     "caption": "The studio story, values and editorial sections.",
@@ -268,6 +274,24 @@
     "title": "Subscribers",
     "caption": "The double opt-in audience and its sources.",
     "group": "Marketing"
+  },
+  {
+    "file": "studio-loyalty.jpg",
+    "title": "Loyalty",
+    "caption": "Points, tiers, rewards and the points ledger.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-gift-cards.jpg",
+    "title": "Gift cards",
+    "caption": "Balances, recipients and status.",
+    "group": "Commerce"
+  },
+  {
+    "file": "account-loyalty.jpg",
+    "title": "Member rewards",
+    "caption": "The customer's balance, tier progress, rewards and history.",
+    "group": "Commerce"
   },
   {
     "file": "studio-settings.jpg",
