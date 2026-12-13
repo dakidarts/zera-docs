@@ -282,6 +282,12 @@
     "group": "Marketing"
   },
   {
+    "file": "studio-segments.jpg",
+    "title": "Segments",
+    "caption": "Saved audiences with rule matching and campaign integration.",
+    "group": "Marketing"
+  },
+  {
     "file": "studio-campaign.jpg",
     "title": "Campaign analytics",
     "caption": "Sends, opens, clicks, recipients and tracking events.",
