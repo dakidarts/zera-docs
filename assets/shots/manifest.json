@@ -342,6 +342,12 @@
     "group": "Commerce"
   },
   {
+    "file": "account-support.jpg",
+    "title": "Support history",
+    "caption": "The customer's tickets, thread, replies and satisfaction rating.",
+    "group": "Commerce"
+  },
+  {
     "file": "account-security.jpg",
     "title": "Security",
     "caption": "Two-factor authentication and active sessions.",
