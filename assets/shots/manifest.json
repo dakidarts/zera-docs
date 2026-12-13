@@ -186,6 +186,42 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-calendar.jpg",
+    "title": "Bookings calendar",
+    "caption": "A month of bookings with pipeline counts and an unscheduled queue.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-product.jpg",
+    "title": "Product workbench",
+    "caption": "Gallery, variants, inventory, signals and recent orders in one place.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-customer.jpg",
+    "title": "Customer detail",
+    "caption": "Lifetime value, orders, addresses, bookings and tickets.",
+    "group": "Commerce"
+  },
+  {
+    "file": "studio-menus.jpg",
+    "title": "Menus",
+    "caption": "Every navigation surface in the storefront.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-menu.jpg",
+    "title": "Menu editor",
+    "caption": "Nested links, page links, visibility and ordering.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-availability.jpg",
+    "title": "Availability",
+    "caption": "Studio opening windows and slot lengths.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-booking.jpg",
     "title": "Booking workbench",
     "caption": "Customer, preferred slot, staff assignment and the event timeline.",
