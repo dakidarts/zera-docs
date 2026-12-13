@@ -241,6 +241,8 @@
 <p>Images get four widths (160, 400, 1200, 1920) in WebP and JPEG, generated on first request and cached in storage next to the original (local or S3). Templates use <code>srcset</code> so browsers pick the right one. <code>python manage.py generate_media_variants [--format jpg|webp|both] [--force]</code> pre-generates everything, for example after a deploy. Non-images (SVG, PDF, fonts) fall back to the original file.</p>
 <h2 id="saved-views">Saved views</h2>
 <p>Every dashboard list can store the current search and filters as a named view. The bookmark dropdown in the toolbar applies a view, renames it (modal) or deletes it; views are per user and per resource, capped at 30 each. The stored parameters are the query string minus pagination and export flags.</p>
+<h2 id="command-palette">Command palette</h2>
+<p><code>⌘K</code> (or <code>Ctrl+K</code>, or the command button in the topbar) opens a keyboard-driven palette. It searches dashboard navigation, quick actions and live content (products, orders, pages, tickets) through <code>/space/command/</code>, respects the signed-in user's capabilities and supports arrow keys plus Enter. Results are grouped into Navigation, Actions and Content.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
