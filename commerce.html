@@ -246,6 +246,17 @@
 <p>Customers ask questions on a product page; they stay pending until approved in <code>/space/r/product-questions/</code>, then render with the studio's answers. <code>SizeGuide</code> rows can be attached to a product, a category or be the default, and feed the size-guide modal.</p>
 <h3 id="back-in-stock">Back-in-stock</h3>
 <p>Sold-out products show a notify form. Requests are stored in <code>StockNotification</code> and managed in <code>/space/r/stock-notifications/</code>.</p>
+<h2 id="abandoned-cart-recovery">Abandoned-cart recovery</h2>
+<p>Every cart carries a long random <code>recovery_token</code>. The <code>recover_abandoned_carts</code></p>
+<p>command emails carts that have an email, at least one item and 24 idle hours</p>
+<p>(configurable with <code>--hours</code>), once per cart. The email links to</p>
+<p><code>/cart/recover/&lt;token&gt;/</code>, which puts the cart back in the visitor's session and</p>
+<p>marks it recovered. Guests can use the link; an authenticated visitor cannot</p>
+<p>claim another account's cart. The email is captured at checkout or from the</p>
+<p>account at login.</p>
+<p><code>/space/marketing/abandoned-carts/</code> lists open carts with idle time and status,</p>
+<p>lets staff send a recovery email by hand, and shows the recovery rate</p>
+<p>(converted carts / emailed carts) and the revenue it brought back.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
