@@ -274,6 +274,8 @@
 <p>reviews are managed in the product workbench, not by CSV.</p>
 <h2 id="bundles">Bundles</h2>
 <p>A bundle is a product with <code>is_bundle = true</code> and <code>BundleItem</code> components (quantity each). Its availability is the minimum component availability divided by the quantity, its compare-at price is the sum of the components, and the bundle price is set by the studio. Adding it to the cart and checking out decrements the components (never the bundle row), and cancelling or returning restores them. The product page lists the included pieces with a saving line, and <code>/space/products/&lt;uuid&gt;/</code> adds or removes components.</p>
+<h2 id="partial-fulfilment">Partial fulfilment</h2>
+<p>Order lines track <code>fulfilled_quantity</code>; a <code>Shipment</code> (number, carrier, tracking, note) groups <code>ShipmentItem</code> rows. From <code>/space/orders/&lt;uuid&gt;/</code> you choose how many of each remaining unit to ship, add tracking and create the shipment: the order moves to <em>partial</em> or <em>fulfilled</em>, tracking is copied onto the order, and the customer gets the shipped email. Quantities are clamped to what is left, and an empty shipment is rejected. The account order page lists the shipments.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
