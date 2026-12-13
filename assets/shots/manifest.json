@@ -60,6 +60,12 @@
     "group": "Storefront"
   },
   {
+    "file": "storefront-bundle.jpg",
+    "title": "Bundle",
+    "caption": "A set sold as one product with component stock and a saving.",
+    "group": "Storefront"
+  },
+  {
     "file": "storefront-about.jpg",
     "title": "About",
     "caption": "The studio story, values and editorial sections.",

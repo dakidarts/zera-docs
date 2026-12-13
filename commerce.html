@@ -269,6 +269,8 @@
 <p>duplicate slug) are reported with their line number and never stop the other</p>
 <p>rows; each saved row runs in its own transaction. Variants, galleries and</p>
 <p>reviews are managed in the product workbench, not by CSV.</p>
+<h2 id="bundles">Bundles</h2>
+<p>A bundle is a product with <code>is_bundle = true</code> and <code>BundleItem</code> components (quantity each). Its availability is the minimum component availability divided by the quantity, its compare-at price is the sum of the components, and the bundle price is set by the studio. Adding it to the cart and checking out decrements the components (never the bundle row), and cancelling or returning restores them. The product page lists the included pieces with a saving line, and <code>/space/products/&lt;uuid&gt;/</code> adds or removes components.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
