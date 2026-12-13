@@ -132,6 +132,12 @@
     "group": "Zera Studio"
   },
   {
+    "file": "studio-editorial-calendar.jpg",
+    "title": "Editorial calendar",
+    "caption": "Published and scheduled stories across the month.",
+    "group": "Content Studio"
+  },
+  {
     "file": "studio-pages.jpg",
     "title": "Pages",
     "caption": "Every public page, with its route, section count, locale and status.",
