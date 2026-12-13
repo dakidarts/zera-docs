@@ -204,6 +204,12 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-currencies.jpg",
+    "title": "Currencies",
+    "caption": "Presentment currencies with their rate against the store currency.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-order.jpg",
     "title": "Order workbench",
     "caption": "Items, timeline, tracking, payments, refunds and internal notes.",
