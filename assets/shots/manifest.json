@@ -198,6 +198,12 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-payouts.jpg",
+    "title": "Payouts",
+    "caption": "Provider settlement lines reconciled against payments.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-orders.jpg",
     "title": "Orders",
     "caption": "Payment, fulfilment and status at a glance.",
