@@ -279,6 +279,8 @@
 <h2 id="multi-currency">Multi-currency</h2>
 <p><code>Currency</code> rows (Commerce → Currencies) hold a code, symbol and a rate against the store currency. <code>CommerceSettings.currency_code</code> stays the currency the store actually charges in; every other currency is presentment only. The header and mobile menu switch the active currency (kept in the session), and the catalogue, cart and checkout convert prices at the configured rate. Because the charge is always settled in the store currency, cart and checkout print the amount that will really be charged whenever a different currency is selected.</p>
 <p>Orders keep <code>currency</code> for payments and refunds and snapshot <code>presentment_currency</code> / <code>presentment_rate</code> so the customer's view of the price at the time of purchase is never lost.</p>
+<h2 id="bulk-variant-editing">Bulk variant editing</h2>
+<p>The product workbench lists every variant in one form. You can edit SKU, price override, compare-at price, stock and active state per row, and use the toolbar to set one price across all rows, add (or subtract) stock, or activate/deactivate everything. Stock changes go through the inventory ledger, so the movement history stays complete. Deleting a variant is still a per-row action with its own form.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
