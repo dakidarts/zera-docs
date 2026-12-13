@@ -204,6 +204,12 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-staff-calendar.jpg",
+    "title": "Staff calendar",
+    "caption": "One staff member's month with bookings, availability and blackout dates.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-calendar.jpg",
     "title": "Bookings calendar",
     "caption": "A month of bookings with pipeline counts and an unscheduled queue.",
