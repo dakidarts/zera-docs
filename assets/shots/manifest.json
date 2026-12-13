@@ -408,6 +408,12 @@
     "group": "Operations"
   },
   {
+    "file": "studio-license-history.jpg",
+    "title": "License history",
+    "caption": "Every activation, validation and deactivation with its reason and actor.",
+    "group": "Operations"
+  },
+  {
     "file": "studio-roles.jpg",
     "title": "Role capability matrix",
     "caption": "What each role can do, with per-user overrides.",
