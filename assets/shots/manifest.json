@@ -204,6 +204,12 @@
     "group": "Commerce"
   },
   {
+    "file": "studio-product-import.jpg",
+    "title": "Product import",
+    "caption": "CSV round trip with mapping, dry-run preview and row-level errors.",
+    "group": "Commerce"
+  },
+  {
     "file": "studio-product.jpg",
     "title": "Product workbench",
     "caption": "Gallery, variants, inventory, signals and recent orders in one place.",
