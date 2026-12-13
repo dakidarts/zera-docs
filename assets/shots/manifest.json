@@ -348,6 +348,12 @@
     "group": "Marketing"
   },
   {
+    "file": "studio-deliverability.jpg",
+    "title": "Deliverability",
+    "caption": "Bounces, complaints and suppression health across providers.",
+    "group": "Marketing"
+  },
+  {
     "file": "studio-abandoned-carts.jpg",
     "title": "Abandoned carts",
     "caption": "Open carts, manual recovery emails and the recovery rate.",
