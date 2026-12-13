@@ -223,7 +223,9 @@
 <ul><li>named events (<code>add_to_cart</code>, <code>view_item</code>, <code>order_placed</code>...) are stored in</li></ul>
 <p>  <code>AnalyticsEvent</code> and can be posted by the frontend to <code>/analytics/event/</code>,</p>
 <ul><li>searches are logged in <code>SearchQuery</code>,</li><li>the dashboard charts traffic, top pages, referrers, searches and conversion,</li><li>a weekly retention cohort table groups visitors by the week they first appeared</li></ul>
-<p>  and shows how many came back in later weeks (a visitor is a hashed IP).</p>
+<p>  and shows how many came back in later weeks (a visitor is a hashed IP),</p>
+<ul><li>a live counter shows visitors and top pages for the last five minutes,</li></ul>
+<p>  refreshed by polling every 30 seconds.</p>
 <p>IP addresses are hashed with <code>ANALYTICS_HASH_SALT</code>; raw addresses are never</p>
 <p>stored.</p>
 <h2 id="settings-and-health">Settings and health</h2>
