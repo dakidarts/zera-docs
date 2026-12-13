@@ -312,6 +312,18 @@
     "group": "Commerce"
   },
   {
+    "file": "account-security.jpg",
+    "title": "Security",
+    "caption": "Two-factor authentication and active sessions.",
+    "group": "Commerce"
+  },
+  {
+    "file": "account-sessions.jpg",
+    "title": "Active sessions",
+    "caption": "Every browser signed into the account, with one-click revocation.",
+    "group": "Commerce"
+  },
+  {
     "file": "account-loyalty.jpg",
     "title": "Member rewards",
     "caption": "The customer's balance, tier progress, rewards and history.",

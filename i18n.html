@@ -216,6 +216,16 @@ python manage.py compilemessages</code></pre>
 <p>The header and dashboard topbar list the languages. <code>GET /i18n/&lt;code&gt;/</code> sets the</p>
 <p><code>zera_language</code> cookie and redirects back, so no POST form is needed. The</p>
 <p>Django session, cookie and <code>LocaleMiddleware</code> do the rest.</p>
+<h2 id="coverage">Coverage</h2>
+<p><code>python scripts/translation_coverage.py</code> reports how much of each catalogue is filled:</p>
+<pre><code class="language-">locale   translated  total  coverage   short UI strings
+fr              849    849    100.0%   829/829 (100%)
+es              849    849    100.0%   829/829 (100%)
+de              849    849    100.0%   829/829 (100%)
+pt              849    849    100.0%   829/829 (100%)
+ar              849    849    100.0%   829/829 (100%)</code></pre>
+<p>Every msgid in every locale is translated by hand. <code>--list</code> prints anything still missing (currently nothing). Long help paragraphs are handled by the same filler as short labels: it parses whole PO entries, so a multi-line msgid is matched and rewritten correctly.</p>
+<p>The catalogue is filled from <code>scripts/translations/</code> (numbered <code>extra*.py</code> tables plus the older per-language modules) - never from a translation service. Each table is positional and validated on load, so a missing line fails loudly instead of shifting every translation.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
