@@ -360,6 +360,12 @@
     "group": "Operations"
   },
   {
+    "file": "studio-roles.jpg",
+    "title": "Role capability matrix",
+    "caption": "What each role can do, with per-user overrides.",
+    "group": "Operations"
+  },
+  {
     "file": "studio-users.jpg",
     "title": "Users & roles",
     "caption": "Staff and customers with role, status and last seen.",

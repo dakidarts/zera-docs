@@ -218,6 +218,16 @@
 <div class="table-wrap"><table><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td><code>SECRET_KEY</code></td><td>Required in production</td></tr><tr><td><code>DEBUG</code></td><td><code>0</code> in production</td></tr><tr><td><code>ALLOWED_HOSTS</code></td><td>Comma separated</td></tr><tr><td><code>CSRF_TRUSTED_ORIGINS</code></td><td>Comma separated full origins</td></tr><tr><td><code>SITE_URL</code></td><td>Absolute URL used in emails</td></tr><tr><td><code>ZERA_EDITION</code></td><td>Ignored by locked builds</td></tr><tr><td><code>LICENSE_ENFORCEMENT</code></td><td>Ignored by locked builds</td></tr><tr><td><code>POSTGRES_*</code></td><td>Optional PostgreSQL</td></tr><tr><td><code>AWS_*</code>, <code>MEDIA_CDN_DOMAIN</code></td><td>Optional S3/CloudFront</td></tr><tr><td><code>EMAIL_FALLBACK_BACKEND</code></td><td>Backend used when no database provider is active</td></tr><tr><td><code>TIME_ZONE</code></td><td>Defaults to UTC</td></tr></tbody></table></div>
 <p>Secrets entered in the dashboard are encrypted at rest. <code>SECRET_KEY</code> must stay</p>
 <p>stable or those values cannot be decrypted.</p>
+<h2 id="roles-and-capabilities">Roles and capabilities</h2>
+<p>Access is capability-based, not hard-coded per view. The registry lives in</p>
+<p><code>apps/accounts/capabilities.py</code> and each staff role has a preset</p>
+<p>(customer: none, support, editor, manager, admin: everything). Superusers always</p>
+<p>hold every capability.</p>
+<p><code>/space/users/roles/</code> edits the matrix. Each user can additionally receive</p>
+<p><em>extra</em> or <em>denied</em> capabilities on their edit page, which override the role.</p>
+<p>Navigation, CMS editing, media, commerce, marketing, support, settings, users</p>
+<p>and licensing all check the matching capability, and the sidebar hides what the</p>
+<p>signed-in user cannot use.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
