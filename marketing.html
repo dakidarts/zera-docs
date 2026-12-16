@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marketing &amp; Email Studio - Zera documentation</title>
-<meta name="description" content="Newsletter, block composer, campaigns and providers.">
+<meta name="description" content="Newsletter, rich Email Studio, campaign and banner libraries, providers and popups.">
 <link rel="canonical" href="https://zera.dakidarts.com/marketing.html">
 <meta property="og:title" content="Marketing &amp; Email Studio - Zera documentation">
-<meta property="og:description" content="Newsletter, block composer, campaigns and providers.">
+<meta property="og:description" content="Newsletter, rich Email Studio, campaign and banner libraries, providers and popups.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/shots/storefront-home.jpg">
 <meta name="theme-color" content="#f6f5f0">
@@ -160,13 +160,21 @@
     <symbol id="sparkle" viewBox="0 0 24 24">
       <path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="bell" viewBox="0 0 24 24">
+      <path d="M6 9a6 6 0 1 1 12 0c0 3.2 1.2 5 2 6H4c.8-1 2-2.8 2-6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M10 18a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="gift" viewBox="0 0 24 24">
+      <rect x="3.5" y="9" width="17" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3.5 12.5h17M12 9v11M12 9c-2.4 0-4-1-4-2.6C8 5.2 9.2 4.5 10.2 5c1.2.5 1.8 2.2 1.8 4Zm0 0c2.4 0 4-1 4-2.6 0-1.2-1.2-1.9-2.2-1.4-1.2.5-1.8 2.2-1.8 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
   </defs>
 </svg>
 
 <a class="docs-skip" href="#main">Skip to content</a>
 <header class="docs-topbar">
   <button class="icon-button docs-nav-toggle" type="button" data-nav-toggle aria-label="Menu"><i class="bi bi-list"></i></button>
-  <a class="docs-brand" href="index.html"><svg aria-hidden="true"><use href="#zera-mark"></use></svg><span>Zera</span><small>Documentation</small></a>
+  <a class="docs-brand" href="index.html"><span class="docs-brand-mark"><svg aria-hidden="true"><use href="#zera-mark"></use></svg></span><span>Zera</span><small>Documentation</small><span class="docs-version-pill">v1.0.0</span></a>
   <nav class="docs-topnav" aria-label="Documentation"><a href="features.html" class="">Features</a><a href="overview.html" class="">Manual</a><a href="deployment.html" class="">Deploy</a><a href="https://demo-zera.dakidarts.com" target="_blank" rel="noopener">Live demo <i class="bi bi-box-arrow-up-right"></i></a></nav>
   <span class="spacer"></span>
   <div class="docs-actions">
@@ -190,18 +198,71 @@
     <div class="docs-article">
   <div class="docs-crumbs"><a href="index.html">Home</a><span>/</span><span>Product</span><span>/</span><span>Marketing & Email Studio</span></div>
   <h1>Marketing & Email Studio</h1>
-  <p class="docs-lede">Newsletter, block composer, campaigns and providers.</p>
-  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-email-studio.jpg" data-shot-alt="Email Studio - Templates and campaigns with a block composer." data-shot-title="Email Studio" data-shot-caption="Templates and campaigns with a block composer."><img src="assets/shots/studio-email-studio.jpg" alt="Email Studio - Templates and campaigns with a block composer." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Email Studio</strong>Templates and campaigns with a block composer.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-email-editor.jpg" data-shot-alt="Email composer - Blocks on the left, live email preview in the middle, fields on the right." data-shot-title="Email composer" data-shot-caption="Blocks on the left, live email preview in the middle, fields on the right."><img src="assets/shots/studio-email-editor.jpg" alt="Email composer - Blocks on the left, live email preview in the middle, fields on the right." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Email composer</strong>Blocks on the left, live email preview in the middle, fields on the right.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-subscribers.jpg" data-shot-alt="Subscribers - The double opt-in audience and its sources." data-shot-title="Subscribers" data-shot-caption="The double opt-in audience and its sources."><img src="assets/shots/studio-subscribers.jpg" alt="Subscribers - The double opt-in audience and its sources." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Subscribers</strong>The double opt-in audience and its sources.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-deliverability.jpg" data-shot-alt="Deliverability - Bounces, complaints and suppression health across providers." data-shot-title="Deliverability" data-shot-caption="Bounces, complaints and suppression health across providers."><img src="assets/shots/studio-deliverability.jpg" alt="Deliverability - Bounces, complaints and suppression health across providers." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Deliverability</strong>Bounces, complaints and suppression health across providers.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-segments.jpg" data-shot-alt="Segments - Saved audiences with rule matching and campaign integration." data-shot-title="Segments" data-shot-caption="Saved audiences with rule matching and campaign integration."><img src="assets/shots/studio-segments.jpg" alt="Segments - Saved audiences with rule matching and campaign integration." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Segments</strong>Saved audiences with rule matching and campaign integration.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-banner.jpg" data-shot-alt="Banner editor - The real banner, click-through stats, events and placement settings." data-shot-title="Banner editor" data-shot-caption="The real banner, click-through stats, events and placement settings."><img src="assets/shots/studio-banner.jpg" alt="Banner editor - The real banner, click-through stats, events and placement settings." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Banner editor</strong>The real banner, click-through stats, events and placement settings.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-loyalty.jpg" data-shot-alt="Loyalty - Points, tiers, rewards and the points ledger." data-shot-title="Loyalty" data-shot-caption="Points, tiers, rewards and the points ledger."><img src="assets/shots/studio-loyalty.jpg" alt="Loyalty - Points, tiers, rewards and the points ledger." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Loyalty</strong>Points, tiers, rewards and the points ledger.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-abandoned-carts.jpg" data-shot-alt="Abandoned carts - Open carts, manual recovery emails and the recovery rate." data-shot-title="Abandoned carts" data-shot-caption="Open carts, manual recovery emails and the recovery rate."><img src="assets/shots/studio-abandoned-carts.jpg" alt="Abandoned carts - Open carts, manual recovery emails and the recovery rate." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Abandoned carts</strong>Open carts, manual recovery emails and the recovery rate.</figcaption></figure></div>
+  <p class="docs-lede">Newsletter, rich Email Studio, campaign and banner libraries, providers and popups.</p>
+  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-email-studio.jpg" data-shot-alt="Email Studio - Every transactional and campaign template with a live rendered preview inside its preview box." data-shot-title="Email Studio" data-shot-caption="Every transactional and campaign template with a live rendered preview inside its preview box."><img src="assets/shots/studio-email-studio.jpg" alt="Email Studio - Every transactional and campaign template with a live rendered preview inside its preview box." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Email Studio</strong>Every transactional and campaign template with a live rendered preview inside its preview box.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-email-editor.jpg" data-shot-alt="Email Studio editor - The rich WYSIWYG block editor: structure rail, live email preview, inspector, media library picker, undo/redo and publish." data-shot-title="Email Studio editor" data-shot-caption="The rich WYSIWYG block editor: structure rail, live email preview, inspector, media library picker, undo/redo and publish."><img src="assets/shots/studio-email-editor.jpg" alt="Email Studio editor - The rich WYSIWYG block editor: structure rail, live email preview, inspector, media library picker, undo/redo and publish." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Email Studio editor</strong>The rich WYSIWYG block editor: structure rail, live email preview, inspector, media library picker, undo/redo and publish.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-subscribers.jpg" data-shot-alt="Subscribers - The double opt-in audience and its sources." data-shot-title="Subscribers" data-shot-caption="The double opt-in audience and its sources."><img src="assets/shots/studio-subscribers.jpg" alt="Subscribers - The double opt-in audience and its sources." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Subscribers</strong>The double opt-in audience and its sources.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-deliverability.jpg" data-shot-alt="Deliverability - Bounces, complaints and suppression health across providers." data-shot-title="Deliverability" data-shot-caption="Bounces, complaints and suppression health across providers."><img src="assets/shots/studio-deliverability.jpg" alt="Deliverability - Bounces, complaints and suppression health across providers." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Deliverability</strong>Bounces, complaints and suppression health across providers.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-segments.jpg" data-shot-alt="Segments - Saved audiences with rule matching and campaign integration." data-shot-title="Segments" data-shot-caption="Saved audiences with rule matching and campaign integration."><img src="assets/shots/studio-segments.jpg" alt="Segments - Saved audiences with rule matching and campaign integration." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Segments</strong>Saved audiences with rule matching and campaign integration.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-banner-studio.jpg" data-shot-alt="Banner Studio - Every banner and popup template with previews, status, template badges and performance." data-shot-title="Banner Studio" data-shot-caption="Every banner and popup template with previews, status, template badges and performance."><img src="assets/shots/studio-banner-studio.jpg" alt="Banner Studio - Every banner and popup template with previews, status, template badges and performance." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Banner Studio</strong>Every banner and popup template with previews, status, template badges and performance.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-banner-editor.jpg" data-shot-alt="Banner editor - Rich body, layered inspector, device preview, media library images and video, targeting and schedule." data-shot-title="Banner editor" data-shot-caption="Rich body, layered inspector, device preview, media library images and video, targeting and schedule."><img src="assets/shots/studio-banner-editor.jpg" alt="Banner editor - Rich body, layered inspector, device preview, media library images and video, targeting and schedule." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Banner editor</strong>Rich body, layered inspector, device preview, media library images and video, targeting and schedule.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-banner.jpg" data-shot-alt="Banner workbench - The real banner, click-through stats, events and placement settings." data-shot-title="Banner workbench" data-shot-caption="The real banner, click-through stats, events and placement settings."><img src="assets/shots/studio-banner.jpg" alt="Banner workbench - The real banner, click-through stats, events and placement settings." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Banner workbench</strong>The real banner, click-through stats, events and placement settings.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-loyalty.jpg" data-shot-alt="Loyalty - Points, tiers, rewards and the points ledger." data-shot-title="Loyalty" data-shot-caption="Points, tiers, rewards and the points ledger."><img src="assets/shots/studio-loyalty.jpg" alt="Loyalty - Points, tiers, rewards and the points ledger." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Loyalty</strong>Points, tiers, rewards and the points ledger.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-abandoned-carts.jpg" data-shot-alt="Abandoned carts - Open carts, manual recovery emails and the recovery rate." data-shot-title="Abandoned carts" data-shot-caption="Open carts, manual recovery emails and the recovery rate."><img src="assets/shots/studio-abandoned-carts.jpg" alt="Abandoned carts - Open carts, manual recovery emails and the recovery rate." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Abandoned carts</strong>Open carts, manual recovery emails and the recovery rate.</figcaption></figure></div>
   <h1 id="marketing-and-email-studio">Marketing and Email Studio</h1>
 <h2 id="subscribers">Subscribers</h2>
 <p>Signups go through a double opt-in: <code>subscribe</code> stores the address as</p>
 <p><code>pending</code>, emails a signed confirmation link and only marks it <code>confirmed</code> when</p>
 <p>the link is opened. Unsubscribing marks the subscriber and adds a suppression so</p>
 <p>the address is never mailed again. Lists group subscribers; sources record where</p>
-<p>they came from.</p>
+<p>they came from. Confirming a subscription also sends the editable welcome email.</p>
 <h2 id="email-studio">Email Studio</h2>
-<p><code>/space/marketing/email/</code> is the block composer for templates and campaigns:</p>
-<ul><li>heading, text, button, image, quote, divider and spacer blocks,</li><li>per-block fields in the right rail,</li><li>live preview of the real table-based email HTML,</li><li>subject, preheader and (for campaigns) audience, list and schedule,</li><li>autosave through the JSON API.</li></ul>
+<p><code>/space/marketing/email/</code> is the rich Email Studio for transactional templates</p>
+<p>and campaigns. Every template and campaign is designed in the same studio shell</p>
+<p>as the Content Studio:</p>
+<ul><li>a topbar with template switcher, device preview (desktop/tablet/mobile),</li></ul>
+<p>  undo/redo, refresh preview, save state, preview in a new tab, Save and Publish,</p>
+<ul><li>a left structure rail with search/filter, drag or arrow reordering,</li></ul>
+<p>  duplicate/delete and a block library with 12 block types: heading, eyebrow,</p>
+<p>  rich text, image (media library), button, quote, callout, columns, signature,</p>
+<p>  divider, spacer and footer,</p>
+<ul><li>a contenteditable rich text inspector with bold, italic, underline,</li></ul>
+<p>  headings, lists, links, alignment, HTML source toggle and undo/redo,</p>
+<ul><li>a live email preview rendered through the same table-based renderer used for</li></ul>
+<p>  real sends, and</p>
+<ul><li>autosave plus explicit Save and Publish actions.</li></ul>
+<p>Block copy supports Django template placeholders (<code>{{ order.number }}</code>,</p>
+<p><code>{{ subscriber.name }}</code>, <code>{% if %}</code>, <code>{% for %}</code>, filters) with safe escaping,</p>
+<p>bleed-free sanitisation and a visible template-error fallback. Images can be</p>
+<p>chosen from the media library or uploaded directly from the image picker; media</p>
+<p>assets are stored by UUID and resolve through the active storage/CDN backend.</p>
+<p>Every rendered email includes the Zera header, footer, preheader and brand</p>
+<p>tokens from the appearance settings.</p>
+<h3 id="template-library-and-previews">Template library and previews</h3>
+<p>The template list page (<code>/space/marketing/email/</code>) shows a live rendered preview</p>
+<p>of every template inside a consistent scaled preview box, with status, kind,</p>
+<p>key, block and update metadata, filters for search, kind and status, and actions</p>
+<p>to edit, preview or duplicate.</p>
+<p><code>seed_email_templates</code> (also called by <code>seed_zera</code>) idempotently seeds:</p>
+<ul><li><strong>36 transactional and notification templates</strong> in <code>templates/emails/*.html</code></li></ul>
+<p>  and matching Email Studio templates with stable keys: account verification,</p>
+<p>  password reset, order acknowledgement, payment received, shipped, status,</p>
+<p>  cancelled, refund, all return updates, cart reminder, back in stock, booking</p>
+<p>  received/confirmed/reminder/status/deposit, contact acknowledgement and reply,</p>
+<p>  ticket acknowledgement/reply/status/CSAT, newsletter confirmation and welcome,</p>
+<p>  notification digest and alert, project/service enquiries, review request, gift</p>
+<p>  card, loyalty reward and payment link.</p>
+<ul><li><strong>12 campaign designs</strong> (<code>campaign_*</code> keys) with images, columns, signatures</li></ul>
+<p>  and calls to action.</p>
+<p>Seeding is idempotent, adopts the legacy "Order confirmation" row and never</p>
+<p>overwrites unrelated custom templates. `python manage.py seed_email_templates</p>
+<p>[--owner-email ...]` can also be run on its own.</p>
+<h3 id="transactional-overrides">Transactional overrides</h3>
+<p>Each built-in email has a stable key. A template with matching key, kind</p>
+<p><code>transactional</code>, status <code>published</code> and "Use as transactional email override"</p>
+<p>enabled replaces the built-in template at send time. Draft, archived or broken</p>
+<p>overrides fall back to the built-in Django template, and callers can still pass</p>
+<p>explicit keys or plain fallbacks. All transactional send paths use this</p>
+<p>resolver, including account verification, password reset, checkout, payment</p>
+<p>receipts and refunds, fulfilment, returns, booking deposits and status changes,</p>
+<p>contact replies, ticket replies/status/CSAT, abandoned carts, back-in-stock</p>
+<p>notices, newsletter and notification emails.</p>
+<p>Templates can be created at <code>/space/marketing/email/templates/new/</code>, edited at</p>
+<p><code>/space/marketing/email/templates/&lt;uuid&gt;/edit/</code>, previewed at</p>
+<p><code>/space/marketing/email/templates/&lt;uuid&gt;/preview/</code>, and campaigns can be created</p>
+<p>and previewed from their own routes. The legacy <code>/space/r/email-templates/</code></p>
+<p>resource remains available.</p>
 <h2 id="campaigns">Campaigns</h2>
 <p><code>Send test</code> delivers one email to any address. <code>Send campaign</code> renders the</p>
 <p>blocks per subscriber, rewrites links through the click tracker, appends an open</p>
@@ -221,8 +282,13 @@
 <h2 id="a-b-subject-tests">A/B subject tests</h2>
 <p>A campaign can carry a second subject (<code>Subject B</code> in the Email Studio settings or the campaign form). Sending assigns each recipient to variant A or B (alternating, and the assignment is kept if a send is retried), and the matching subject is used for that email. The campaign detail page compares both variants side by side: sent, opens, clicks, open/click rates and a "Leading" badge on the better open rate. The recipient table shows each person's variant, and the open/click events are the same ones used for the overall stats.</p>
 <h2 id="deliverability">Deliverability</h2>
-<p>Email providers post events to <code>/webhooks/email/&lt;provider&gt;/?secret=...</code> (or the <code>X-Zera-Email-Secret</code> header), authenticated with <code>EMAIL_WEBHOOK_SECRET</code>. SendGrid lists, Mailgun payloads (with HMAC signature verification), Postmark records and a generic <code>{event, email, message_id, url, campaign_id}</code> shape are understood. Events land in <code>EmailEvent</code>; a bounce suppresses the address and marks the subscriber bounced, a complaint or unsubscribe suppresses it and marks the subscriber unsubscribed. Duplicate provider event ids are ignored.</p>
+<p>Email providers post events to <code>/webhooks/email/&lt;provider&gt;/?secret=...</code> (or the</p>
+<p><code>X-Zera-Email-Secret</code> header), authenticated with <code>EMAIL_WEBHOOK_SECRET</code>. SendGrid lists, Mailgun payloads (with HMAC signature verification), Postmark records and a generic <code>{event, email, message_id, url, campaign_id}</code> shape are understood. Events land in <code>EmailEvent</code>; a bounce suppresses the address and marks the subscriber bounced, a complaint or unsubscribe suppresses it and marks the subscriber unsubscribed. Duplicate provider event ids are ignored.</p>
 <p><code>/space/marketing/deliverability/</code> reports sent/failed, open, click, bounce, complaint and unsubscribe rates for 7, 30 or 90 days, with per-campaign and per-provider tables, recent bounces/complaints, the most clicked links and the suppression list (also editable as the Suppressions resource).</p>
+<h2 id="banners-and-popups">Banners and popups</h2>
+<p>Banners live in the Banner Studio at <code>/space/studio/banners/</code> (sidebar: <strong>Banner Studio</strong>). It includes a searchable card list with rendered previews, template badges, impressions, clicks and status, plus a full rich editor with:</p>
+<ul><li>15 Zera template presets across announcement bar, footer strip, home hero, inline promo, checkout/account notes and popup designs — including image and video popups (<code>popup-video</code>, <code>popup-image-split</code>, <code>popup-offer</code>, <code>popup-lead-magnet</code>, <code>popup-booking</code>, etc.).</li><li>a live desktop/tablet/mobile preview, contenteditable rich body with toolbar and HTML source toggle, layered inspector for eyebrow, heading, body, primary/secondary CTAs, image, video, dismiss and design.</li><li>media-library picker and upload for images and videos, plus a safe optional video URL fallback, with poster image support.</li><li>placement, style, scheduling window validation (end before start is rejected), target paths, languages and page targeting, popup delay and frequency window, publish/save actions and activity logging.</li></ul>
+<p>On the public site, banners render through <code>templates/public/partials/banner.html</code> across announcement, hero, popup, footer, checkout and account placements. Popups remember dismissal/frequency state, record view/dismiss beacons (<code>/banners/&lt;uuid&gt;/view/</code>, <code>/banners/&lt;uuid&gt;/dismiss/</code>), delay opening, support video with reduced-motion respect, and track CTA clicks (including secondary CTAs) through the safe redirect endpoint. Existing SiteSettings announcements remain as a fallback. Demo banners are idempotently seeded by <code>seed_zera</code>.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
 </div>
   </main>
@@ -238,7 +304,7 @@
       <div><h3>Product</h3><a href="features.html">Features</a><a href="commerce.html">Commerce</a><a href="marketing.html">Marketing</a><a href="i18n.html">Languages</a></div>
       <div><h3>Build</h3><a href="deployment.html">Deployment</a><a href="distribution.html">Distribution</a><a href='licensing.html'>Licensing</a><a href="testing.html">Testing</a></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Made with care in San Francisco.</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Built with Django by DakidArts.</span></div>
   </div>
 </footer>
 <div class="docs-modal" id="searchModal" hidden>

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Configuration - Zera documentation</title>
-<meta name="description" content="Branding, theme, commerce, SEO, email and payments - all in the dashboard.">
+<meta name="description" content="Branding, theme, commerce, SEO, email, storage/CDN and payments - all in the dashboard.">
 <link rel="canonical" href="https://zera.dakidarts.com/configuration.html">
 <meta property="og:title" content="Configuration - Zera documentation">
-<meta property="og:description" content="Branding, theme, commerce, SEO, email and payments - all in the dashboard.">
+<meta property="og:description" content="Branding, theme, commerce, SEO, email, storage/CDN and payments - all in the dashboard.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/shots/storefront-home.jpg">
 <meta name="theme-color" content="#f6f5f0">
@@ -160,13 +160,21 @@
     <symbol id="sparkle" viewBox="0 0 24 24">
       <path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="bell" viewBox="0 0 24 24">
+      <path d="M6 9a6 6 0 1 1 12 0c0 3.2 1.2 5 2 6H4c.8-1 2-2.8 2-6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M10 18a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="gift" viewBox="0 0 24 24">
+      <rect x="3.5" y="9" width="17" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3.5 12.5h17M12 9v11M12 9c-2.4 0-4-1-4-2.6C8 5.2 9.2 4.5 10.2 5c1.2.5 1.8 2.2 1.8 4Zm0 0c2.4 0 4-1 4-2.6 0-1.2-1.2-1.9-2.2-1.4-1.2.5-1.8 2.2-1.8 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
   </defs>
 </svg>
 
 <a class="docs-skip" href="#main">Skip to content</a>
 <header class="docs-topbar">
   <button class="icon-button docs-nav-toggle" type="button" data-nav-toggle aria-label="Menu"><i class="bi bi-list"></i></button>
-  <a class="docs-brand" href="index.html"><svg aria-hidden="true"><use href="#zera-mark"></use></svg><span>Zera</span><small>Documentation</small></a>
+  <a class="docs-brand" href="index.html"><span class="docs-brand-mark"><svg aria-hidden="true"><use href="#zera-mark"></use></svg></span><span>Zera</span><small>Documentation</small><span class="docs-version-pill">v1.0.0</span></a>
   <nav class="docs-topnav" aria-label="Documentation"><a href="features.html" class="">Features</a><a href="overview.html" class="">Manual</a><a href="deployment.html" class="">Deploy</a><a href="https://demo-zera.dakidarts.com" target="_blank" rel="noopener">Live demo <i class="bi bi-box-arrow-up-right"></i></a></nav>
   <span class="spacer"></span>
   <div class="docs-actions">
@@ -190,8 +198,8 @@
     <div class="docs-article">
   <div class="docs-crumbs"><a href="index.html">Home</a><span>/</span><span>Start here</span><span>/</span><span>Configuration</span></div>
   <h1>Configuration</h1>
-  <p class="docs-lede">Branding, theme, commerce, SEO, email and payments - all in the dashboard.</p>
-  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-settings.jpg" data-shot-alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." data-shot-title="Settings" data-shot-caption="Identity, appearance, commerce and SEO, grouped in tabs."><img src="assets/shots/studio-settings.jpg" alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Settings</strong>Identity, appearance, commerce and SEO, grouped in tabs.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/account-support.jpg" data-shot-alt="Support history - The customer&#x27;s tickets, thread, replies and satisfaction rating." data-shot-title="Support history" data-shot-caption="The customer&#x27;s tickets, thread, replies and satisfaction rating."><img src="assets/shots/account-support.jpg" alt="Support history - The customer&#x27;s tickets, thread, replies and satisfaction rating." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Support history</strong>The customer&#x27;s tickets, thread, replies and satisfaction rating.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/account-security.jpg" data-shot-alt="Security - Two-factor authentication and active sessions." data-shot-title="Security" data-shot-caption="Two-factor authentication and active sessions."><img src="assets/shots/account-security.jpg" alt="Security - Two-factor authentication and active sessions." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Security</strong>Two-factor authentication and active sessions.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/account-sessions.jpg" data-shot-alt="Active sessions - Every browser signed into the account, with one-click revocation." data-shot-title="Active sessions" data-shot-caption="Every browser signed into the account, with one-click revocation."><img src="assets/shots/account-sessions.jpg" alt="Active sessions - Every browser signed into the account, with one-click revocation." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Active sessions</strong>Every browser signed into the account, with one-click revocation.</figcaption></figure></div>
+  <p class="docs-lede">Branding, theme, commerce, SEO, email, storage/CDN and payments - all in the dashboard.</p>
+  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-settings.jpg" data-shot-alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." data-shot-title="Settings" data-shot-caption="Identity, appearance, commerce and SEO, grouped in tabs."><img src="assets/shots/studio-settings.jpg" alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Settings</strong>Identity, appearance, commerce and SEO, grouped in tabs.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-storage.jpg" data-shot-alt="Storage &amp; CDN - Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings." data-shot-title="Storage &amp; CDN" data-shot-caption="Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings."><img src="assets/shots/studio-storage.jpg" alt="Storage &amp; CDN - Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Storage &amp; CDN</strong>Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/account-overview.jpg" data-shot-alt="Account overview - Profile photo, greeting, quick cards, orders, saved pieces and notifications in one rich account centre." data-shot-title="Account overview" data-shot-caption="Profile photo, greeting, quick cards, orders, saved pieces and notifications in one rich account centre."><img src="assets/shots/account-overview.jpg" alt="Account overview - Profile photo, greeting, quick cards, orders, saved pieces and notifications in one rich account centre." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Account overview</strong>Profile photo, greeting, quick cards, orders, saved pieces and notifications in one rich account centre.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/account-profile.jpg" data-shot-alt="Account details &amp; photo - Profile photo upload, personal details, language and marketing preferences under the shared account shell." data-shot-title="Account details &amp; photo" data-shot-caption="Profile photo upload, personal details, language and marketing preferences under the shared account shell."><img src="assets/shots/account-profile.jpg" alt="Account details &amp; photo - Profile photo upload, personal details, language and marketing preferences under the shared account shell." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Account details &amp; photo</strong>Profile photo upload, personal details, language and marketing preferences under the shared account shell.</figcaption></figure></div>
   <h1 id="configuration">Configuration</h1>
 <p>Everything the buyer should not have to edit in code lives in the dashboard:</p>
 <ul><li><strong>Settings → Identity</strong>: site name, wordmark, tagline, description, emails,</li></ul>
@@ -202,20 +210,32 @@
 <p>  threshold, order prefix, low-stock threshold, guest checkout.</p>
 <ul><li><strong>Settings → SEO &amp; analytics</strong>: title suffix, default description, GA4, GTM,</li></ul>
 <p>  Meta pixel, robots policy.</p>
+<ul><li><strong>Settings → Storage &amp; CDN</strong>: current backend, S3 bucket/region/endpoint,</li></ul>
+<p>  CloudFront domain/distribution, CDN-only mode, ACL/auth/overwrite flags,</p>
+<p>  credential presence (never secret values), and configuration warnings.</p>
 <ul><li><strong>Email providers</strong> (<code>/space/r/email-providers/</code>): SMTP, console, SendGrid,</li></ul>
 <p>  Mailgun, Postmark, Amazon SES. The database provider wins at send time; the</p>
 <p>  environment fallback is <code>EMAIL_FALLBACK_BACKEND</code>.</p>
-<ul><li><strong>Payment providers</strong> (<code>/space/r/payments/</code>): Stripe, PayPal, Flutterwave and</li></ul>
-<p>  manual bank transfer. Secret keys are encrypted at rest with a key derived</p>
-<p>  from <code>SECRET_KEY</code>.</p>
-<ul><li><strong>Banners</strong> (<code>/space/r/banners/</code>): announcement, hero, popup, footer,</li></ul>
-<p>  checkout and account placements with a scheduling window.</p>
-<ul><li><strong>Menus</strong> (<code>/space/r/menus/</code>): header, mobile, footer columns, account and</li></ul>
-<p>  legal menus.</p>
+<ul><li><strong>Email Studio</strong> (<code>/space/marketing/email/</code>): rich editor, transactional and</li></ul>
+<p>  campaign template libraries, previews and publishing. Built-in templates can</p>
+<p>  be seeded with <code>python manage.py seed_email_templates</code> (or <code>seed_zera</code>).</p>
+<ul><li><strong>Banner Studio</strong> (<code>/space/studio/banners/</code>): rich banner and popup templates</li></ul>
+<p>  with images/video, placement, schedule, targeting and frequency controls.</p>
+<ul><li><strong>Payment providers</strong> (<code>/space/r/payment-providers/</code>): Stripe, PayPal,</li></ul>
+<p>  Flutterwave and manual bank transfer. Secret keys are encrypted at rest with a</p>
+<p>  key derived from <code>SECRET_KEY</code>.</p>
+<ul><li><strong>Menus</strong> (<code>/space/content/menus/</code>): header, mobile, footer columns, account</li></ul>
+<p>  and legal menus.</p>
 <ul><li><strong>License</strong> (<code>/space/license/</code>, DakidArts edition only): LicenseHub URL,</li></ul>
 <p>  product key, offline grace and activation.</p>
 <h2 id="environment">Environment</h2>
-<div class="table-wrap"><table><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td><code>SECRET_KEY</code></td><td>Required in production</td></tr><tr><td><code>DEBUG</code></td><td><code>0</code> in production</td></tr><tr><td><code>ALLOWED_HOSTS</code></td><td>Comma separated</td></tr><tr><td><code>CSRF_TRUSTED_ORIGINS</code></td><td>Comma separated full origins</td></tr><tr><td><code>SITE_URL</code></td><td>Absolute URL used in emails</td></tr><tr><td><code>ZERA_EDITION</code></td><td>Ignored by locked builds</td></tr><tr><td><code>LICENSE_ENFORCEMENT</code></td><td>Ignored by locked builds</td></tr><tr><td><code>POSTGRES_*</code></td><td>Optional PostgreSQL</td></tr><tr><td><code>AWS_*</code>, <code>MEDIA_CDN_DOMAIN</code></td><td>Optional S3/CloudFront</td></tr><tr><td><code>EMAIL_FALLBACK_BACKEND</code></td><td>Backend used when no database provider is active</td></tr><tr><td><code>TIME_ZONE</code></td><td>Defaults to UTC</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td><code>SECRET_KEY</code></td><td>Required in production</td></tr><tr><td><code>DEBUG</code></td><td><code>0</code> in production</td></tr><tr><td><code>ALLOWED_HOSTS</code></td><td>Comma separated</td></tr><tr><td><code>CSRF_TRUSTED_ORIGINS</code></td><td>Comma separated full origins</td></tr><tr><td><code>SITE_URL</code></td><td>Absolute URL used in emails</td></tr><tr><td><code>ZERA_EDITION</code></td><td>Ignored by locked builds</td></tr><tr><td><code>LICENSE_ENFORCEMENT</code></td><td>Ignored by locked builds</td></tr><tr><td><code>POSTGRES_*</code></td><td>Optional PostgreSQL</td></tr><tr><td><code>EMAIL_FALLBACK_BACKEND</code></td><td>Backend used when no database provider is active</td></tr><tr><td><code>TIME_ZONE</code></td><td>Defaults to UTC</td></tr></tbody></table></div>
+<h3 id="media-storage-s3-and-cloudfront">Media storage, S3 and CloudFront</h3>
+<div class="table-wrap"><table><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td><code>AWS_STORAGE_BUCKET_NAME</code></td><td>Enables S3 media storage (local filesystem stays the default when empty)</td></tr><tr><td><code>AWS_S3_REGION_NAME</code></td><td>S3 region, e.g. <code>eu-west-1</code></td></tr><tr><td><code>AWS_S3_ENDPOINT_URL</code></td><td>Optional S3-compatible endpoint (MinIO, R2, custom AWS endpoint)</td></tr><tr><td><code>AWS_ACCESS_KEY_ID</code>, <code>AWS_SECRET_ACCESS_KEY</code>, <code>AWS_SESSION_TOKEN</code></td><td>Credentials; env/instance role credentials are used when omitted</td></tr><tr><td><code>MEDIA_CDN_DOMAIN</code> or <code>AWS_S3_CUSTOM_DOMAIN</code></td><td>CloudFront/custom CDN domain for public media URLs (<code>MEDIA_CDN_DOMAIN</code> wins)</td></tr><tr><td><code>MEDIA_USE_CDN_ONLY</code></td><td>Set to <code>1</code> to force public media URLs through the configured CDN</td></tr><tr><td><code>CLOUDFRONT_DISTRIBUTION_ID</code> or <code>AWS_CLOUDFRONT_DISTRIBUTION_ID</code></td><td>Distribution id shown in settings for cache/invalidation workflows</td></tr><tr><td><code>AWS_DEFAULT_ACL</code></td><td>Optional canned ACL for uploaded objects</td></tr><tr><td><code>AWS_QUERYSTRING_AUTH</code></td><td>Enable signed S3 URLs (default off for public assets)</td></tr><tr><td><code>AWS_S3_FILE_OVERWRITE</code></td><td>Whether uploads may overwrite an existing key (default off)</td></tr><tr><td><code>AWS_S3_SIGNATURE_VERSION</code>, <code>AWS_S3_ADDRESSING_STYLE</code>, <code>AWS_S3_URL_PROTOCOL</code>, <code>AWS_S3_CACHE_CONTROL</code></td><td>Optional S3 client/URL tuning</td></tr></tbody></table></div>
+<p>With S3 + CloudFront configured, <code>python manage.py sync_media_to_cdn</code> uploads</p>
+<p>local media and variants to S3/CloudFront idempotently; <code>--dry-run</code>, <code>--force</code></p>
+<p>and <code>--asset UUID</code> are supported. Private assets never use the public CDN</p>
+<p>domain.</p>
 <p>Secrets entered in the dashboard are encrypted at rest. <code>SECRET_KEY</code> must stay</p>
 <p>stable or those values cannot be decrypted.</p>
 <h2 id="roles-and-capabilities">Roles and capabilities</h2>
@@ -243,7 +263,7 @@
       <div><h3>Product</h3><a href="features.html">Features</a><a href="commerce.html">Commerce</a><a href="marketing.html">Marketing</a><a href="i18n.html">Languages</a></div>
       <div><h3>Build</h3><a href="deployment.html">Deployment</a><a href="distribution.html">Distribution</a><a href='licensing.html'>Licensing</a><a href="testing.html">Testing</a></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Made with care in San Francisco.</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Built with Django by DakidArts.</span></div>
   </div>
 </footer>
 <div class="docs-modal" id="searchModal" hidden>

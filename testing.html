@@ -160,13 +160,21 @@
     <symbol id="sparkle" viewBox="0 0 24 24">
       <path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="bell" viewBox="0 0 24 24">
+      <path d="M6 9a6 6 0 1 1 12 0c0 3.2 1.2 5 2 6H4c.8-1 2-2.8 2-6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M10 18a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="gift" viewBox="0 0 24 24">
+      <rect x="3.5" y="9" width="17" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3.5 12.5h17M12 9v11M12 9c-2.4 0-4-1-4-2.6C8 5.2 9.2 4.5 10.2 5c1.2.5 1.8 2.2 1.8 4Zm0 0c2.4 0 4-1 4-2.6 0-1.2-1.2-1.9-2.2-1.4-1.2.5-1.8 2.2-1.8 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
   </defs>
 </svg>
 
 <a class="docs-skip" href="#main">Skip to content</a>
 <header class="docs-topbar">
   <button class="icon-button docs-nav-toggle" type="button" data-nav-toggle aria-label="Menu"><i class="bi bi-list"></i></button>
-  <a class="docs-brand" href="index.html"><svg aria-hidden="true"><use href="#zera-mark"></use></svg><span>Zera</span><small>Documentation</small></a>
+  <a class="docs-brand" href="index.html"><span class="docs-brand-mark"><svg aria-hidden="true"><use href="#zera-mark"></use></svg></span><span>Zera</span><small>Documentation</small><span class="docs-version-pill">v1.0.0</span></a>
   <nav class="docs-topnav" aria-label="Documentation"><a href="features.html" class="">Features</a><a href="overview.html" class="">Manual</a><a href="deployment.html" class="">Deploy</a><a href="https://demo-zera.dakidarts.com" target="_blank" rel="noopener">Live demo <i class="bi bi-box-arrow-up-right"></i></a></nav>
   <span class="spacer"></span>
   <div class="docs-actions">
@@ -191,7 +199,7 @@
   <div class="docs-crumbs"><a href="index.html">Home</a><span>/</span><span>Ship and operate</span><span>/</span><span>Testing & QA</span></div>
   <h1>Testing & QA</h1>
   <p class="docs-lede">The suite and the browser checklist.</p>
-  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-editor.jpg" data-shot-alt="The Content Studio - Left: sections. Centre: the real page preview. Right: the schema-driven inspector." data-shot-title="The Content Studio" data-shot-caption="Left: sections. Centre: the real page preview. Right: the schema-driven inspector."><img src="assets/shots/studio-editor.jpg" alt="The Content Studio - Left: sections. Centre: the real page preview. Right: the schema-driven inspector." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>The Content Studio</strong>Left: sections. Centre: the real page preview. Right: the schema-driven inspector.</figcaption></figure></div>
+  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-editor.jpg" data-shot-alt="The Content Studio - Left: sections. Centre: the real page preview. Right: the schema-driven inspector." data-shot-title="The Content Studio" data-shot-caption="Left: sections. Centre: the real page preview. Right: the schema-driven inspector."><img src="assets/shots/studio-editor.jpg" alt="The Content Studio - Left: sections. Centre: the real page preview. Right: the schema-driven inspector." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>The Content Studio</strong>Left: sections. Centre: the real page preview. Right: the schema-driven inspector.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-editor-library.jpg" data-shot-alt="Section library - Searchable block library with category pills and live preview thumbnails rendered from the HTML preview endpoint." data-shot-title="Section library" data-shot-caption="Searchable block library with category pills and live preview thumbnails rendered from the HTML preview endpoint."><img src="assets/shots/studio-editor-library.jpg" alt="Section library - Searchable block library with category pills and live preview thumbnails rendered from the HTML preview endpoint." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Section library</strong>Searchable block library with category pills and live preview thumbnails rendered from the HTML preview endpoint.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-media-drawer.jpg" data-shot-alt="Media drawer - Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync." data-shot-title="Media drawer" data-shot-caption="Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync."><img src="assets/shots/studio-media-drawer.jpg" alt="Media drawer - Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Media drawer</strong>Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync.</figcaption></figure></div>
   <h1 id="testing">Testing</h1>
 <pre><code class="language-bash">python manage.py check
 python manage.py makemigrations --check --dry-run
@@ -223,7 +231,7 @@ python manage.py test apps</code></pre>
       <div><h3>Product</h3><a href="features.html">Features</a><a href="commerce.html">Commerce</a><a href="marketing.html">Marketing</a><a href="i18n.html">Languages</a></div>
       <div><h3>Build</h3><a href="deployment.html">Deployment</a><a href="distribution.html">Distribution</a><a href='licensing.html'>Licensing</a><a href="testing.html">Testing</a></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Made with care in San Francisco.</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Built with Django by DakidArts.</span></div>
   </div>
 </footer>
 <div class="docs-modal" id="searchModal" hidden>

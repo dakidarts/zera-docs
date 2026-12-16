@@ -276,8 +276,20 @@
     "group": "Commerce"
   },
   {
-    "file": "studio-banner.jpg",
+    "file": "studio-banner-studio.jpg",
+    "title": "Banner Studio",
+    "caption": "Every banner and popup template with previews, status, template badges and performance.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-banner-editor.jpg",
     "title": "Banner editor",
+    "caption": "Rich body, layered inspector, device preview, media library images and video, targeting and schedule.",
+    "group": "Marketing"
+  },
+  {
+    "file": "studio-banner.jpg",
+    "title": "Banner workbench",
     "caption": "The real banner, click-through stats, events and placement settings.",
     "group": "Marketing"
   },
@@ -308,7 +320,7 @@
   {
     "file": "studio-email-studio.jpg",
     "title": "Email Studio",
-    "caption": "Templates and campaigns with a block composer.",
+    "caption": "Every transactional and campaign template with a live rendered preview inside its preview box.",
     "group": "Marketing"
   },
   {
@@ -330,12 +342,6 @@
     "group": "Marketing"
   },
   {
-    "file": "account-notification-prefs.jpg",
-    "title": "Notification preferences",
-    "caption": "Channels and digest frequency for the customer.",
-    "group": "Commerce"
-  },
-  {
     "file": "studio-collections.jpg",
     "title": "Collections",
     "caption": "Curated edits that cut across categories.",
@@ -343,8 +349,8 @@
   },
   {
     "file": "studio-email-editor.jpg",
-    "title": "Email composer",
-    "caption": "Blocks on the left, live email preview in the middle, fields on the right.",
+    "title": "Email Studio editor",
+    "caption": "The rich WYSIWYG block editor: structure rail, live email preview, inspector, media library picker, undo/redo and publish.",
     "group": "Marketing"
   },
   {
@@ -378,33 +384,15 @@
     "group": "Commerce"
   },
   {
-    "file": "account-support.jpg",
-    "title": "Support history",
-    "caption": "The customer's tickets, thread, replies and satisfaction rating.",
-    "group": "Commerce"
-  },
-  {
-    "file": "account-security.jpg",
-    "title": "Security",
-    "caption": "Two-factor authentication and active sessions.",
-    "group": "Commerce"
-  },
-  {
-    "file": "account-sessions.jpg",
-    "title": "Active sessions",
-    "caption": "Every browser signed into the account, with one-click revocation.",
-    "group": "Commerce"
-  },
-  {
-    "file": "account-loyalty.jpg",
-    "title": "Member rewards",
-    "caption": "The customer's balance, tier progress, rewards and history.",
-    "group": "Commerce"
-  },
-  {
     "file": "studio-settings.jpg",
     "title": "Settings",
     "caption": "Identity, appearance, commerce and SEO, grouped in tabs.",
+    "group": "Operations"
+  },
+  {
+    "file": "studio-storage.jpg",
+    "title": "Storage & CDN",
+    "caption": "Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings.",
     "group": "Operations"
   },
   {
@@ -438,9 +426,81 @@
     "group": "Operations"
   },
   {
+    "file": "studio-editor-seo.jpg",
+    "title": "Content Studio SEO panel",
+    "caption": "SEO title, description, canonical URL, OG image picker from the media library, noindex, sitemap/sign-in toggles and live search/social previews.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-editor-theme.jpg",
+    "title": "Content Studio theme panel",
+    "caption": "Edit light and dark appearance tokens, fonts, radius and custom CSS without leaving the editor.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-editor-settings.jpg",
+    "title": "Content Studio settings panel",
+    "caption": "Page title, slug, route, visibility, locale, paths and redirects, duplicate and discard.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-editor-library.jpg",
+    "title": "Section library",
+    "caption": "Searchable block library with category pills and live preview thumbnails rendered from the HTML preview endpoint.",
+    "group": "Content Studio"
+  },
+  {
+    "file": "studio-media-drawer.jpg",
+    "title": "Media drawer",
+    "caption": "Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync.",
+    "group": "Content Studio"
+  },
+  {
     "file": "studio-dashboard-dark.jpg",
     "title": "Studio dark mode",
     "caption": "The dashboard in dark mode.",
     "group": "Zera Studio"
+  },
+  {
+    "file": "account-overview.jpg",
+    "title": "Account overview",
+    "caption": "Profile photo, greeting, quick cards, orders, saved pieces and notifications in one rich account centre.",
+    "group": "Account"
+  },
+  {
+    "file": "account-profile.jpg",
+    "title": "Account details & photo",
+    "caption": "Profile photo upload, personal details, language and marketing preferences under the shared account shell.",
+    "group": "Account"
+  },
+  {
+    "file": "account-security.jpg",
+    "title": "Security",
+    "caption": "Passkeys, two-factor authentication, recovery codes and recent sign-ins.",
+    "group": "Account"
+  },
+  {
+    "file": "account-sessions.jpg",
+    "title": "Active sessions",
+    "caption": "Every browser signed into the account, with one-click revocation.",
+    "group": "Account"
+  },
+  {
+    "file": "account-loyalty.jpg",
+    "title": "Member rewards",
+    "caption": "The customer's balance, tier progress, rewards and history.",
+    "group": "Account"
+  },
+  {
+    "file": "account-support.jpg",
+    "title": "Support history",
+    "caption": "The customer's tickets, thread, replies and satisfaction rating.",
+    "group": "Account"
+  },
+  {
+    "file": "account-notification-prefs.jpg",
+    "title": "Notification preferences",
+    "caption": "Email categories, instant/daily/weekly digests and browser push.",
+    "group": "Account"
   }
 ]

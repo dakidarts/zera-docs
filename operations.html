@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Operations - Zera documentation</title>
-<meta name="description" content="Support, banners, notifications, media and analytics.">
+<meta name="description" content="Support, banners, notifications, media/CDN and analytics.">
 <link rel="canonical" href="https://zera.dakidarts.com/operations.html">
 <meta property="og:title" content="Operations - Zera documentation">
-<meta property="og:description" content="Support, banners, notifications, media and analytics.">
+<meta property="og:description" content="Support, banners, notifications, media/CDN and analytics.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/shots/storefront-home.jpg">
 <meta name="theme-color" content="#f6f5f0">
@@ -160,13 +160,21 @@
     <symbol id="sparkle" viewBox="0 0 24 24">
       <path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="bell" viewBox="0 0 24 24">
+      <path d="M6 9a6 6 0 1 1 12 0c0 3.2 1.2 5 2 6H4c.8-1 2-2.8 2-6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M10 18a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="gift" viewBox="0 0 24 24">
+      <rect x="3.5" y="9" width="17" height="11" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3.5 12.5h17M12 9v11M12 9c-2.4 0-4-1-4-2.6C8 5.2 9.2 4.5 10.2 5c1.2.5 1.8 2.2 1.8 4Zm0 0c2.4 0 4-1 4-2.6 0-1.2-1.2-1.9-2.2-1.4-1.2.5-1.8 2.2-1.8 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
   </defs>
 </svg>
 
 <a class="docs-skip" href="#main">Skip to content</a>
 <header class="docs-topbar">
   <button class="icon-button docs-nav-toggle" type="button" data-nav-toggle aria-label="Menu"><i class="bi bi-list"></i></button>
-  <a class="docs-brand" href="index.html"><svg aria-hidden="true"><use href="#zera-mark"></use></svg><span>Zera</span><small>Documentation</small></a>
+  <a class="docs-brand" href="index.html"><span class="docs-brand-mark"><svg aria-hidden="true"><use href="#zera-mark"></use></svg></span><span>Zera</span><small>Documentation</small><span class="docs-version-pill">v1.0.0</span></a>
   <nav class="docs-topnav" aria-label="Documentation"><a href="features.html" class="">Features</a><a href="overview.html" class="">Manual</a><a href="deployment.html" class="">Deploy</a><a href="https://demo-zera.dakidarts.com" target="_blank" rel="noopener">Live demo <i class="bi bi-box-arrow-up-right"></i></a></nav>
   <span class="spacer"></span>
   <div class="docs-actions">
@@ -190,41 +198,107 @@
     <div class="docs-article">
   <div class="docs-crumbs"><a href="index.html">Home</a><span>/</span><span>Product</span><span>/</span><span>Operations</span></div>
   <h1>Operations</h1>
-  <p class="docs-lede">Support, banners, notifications, media and analytics.</p>
-  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-media.jpg" data-shot-alt="Media library - Images, documents and fonts with thumbnails, metadata and copy-URL actions." data-shot-title="Media library" data-shot-caption="Images, documents and fonts with thumbnails, metadata and copy-URL actions."><img src="assets/shots/studio-media.jpg" alt="Media library - Images, documents and fonts with thumbnails, metadata and copy-URL actions." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Media library</strong>Images, documents and fonts with thumbnails, metadata and copy-URL actions.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-users.jpg" data-shot-alt="Users &amp; roles - Staff and customers with role, status and last seen." data-shot-title="Users &amp; roles" data-shot-caption="Staff and customers with role, status and last seen."><img src="assets/shots/studio-users.jpg" alt="Users &amp; roles - Staff and customers with role, status and last seen." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Users &amp; roles</strong>Staff and customers with role, status and last seen.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-roles.jpg" data-shot-alt="Role capability matrix - What each role can do, with per-user overrides." data-shot-title="Role capability matrix" data-shot-caption="What each role can do, with per-user overrides."><img src="assets/shots/studio-roles.jpg" alt="Role capability matrix - What each role can do, with per-user overrides." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Role capability matrix</strong>What each role can do, with per-user overrides.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-webhooks.jpg" data-shot-alt="Webhook events - Every provider delivery with processing status and errors." data-shot-title="Webhook events" data-shot-caption="Every provider delivery with processing status and errors."><img src="assets/shots/studio-webhooks.jpg" alt="Webhook events - Every provider delivery with processing status and errors." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Webhook events</strong>Every provider delivery with processing status and errors.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-settings.jpg" data-shot-alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." data-shot-title="Settings" data-shot-caption="Identity, appearance, commerce and SEO, grouped in tabs."><img src="assets/shots/studio-settings.jpg" alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Settings</strong>Identity, appearance, commerce and SEO, grouped in tabs.</figcaption></figure></div>
+  <p class="docs-lede">Support, banners, notifications, media/CDN and analytics.</p>
+  <div class="shot-grid"><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-media.jpg" data-shot-alt="Media library - Images, documents and fonts with thumbnails, metadata and copy-URL actions." data-shot-title="Media library" data-shot-caption="Images, documents and fonts with thumbnails, metadata and copy-URL actions."><img src="assets/shots/studio-media.jpg" alt="Media library - Images, documents and fonts with thumbnails, metadata and copy-URL actions." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Media library</strong>Images, documents and fonts with thumbnails, metadata and copy-URL actions.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-media-drawer.jpg" data-shot-alt="Media drawer - Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync." data-shot-title="Media drawer" data-shot-caption="Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync."><img src="assets/shots/studio-media-drawer.jpg" alt="Media drawer - Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Media drawer</strong>Right-side drawer with rich telemetry, variants, usage references, copy actions, metadata editing and S3/CDN sync.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-users.jpg" data-shot-alt="Users &amp; roles - Staff and customers with role, status and last seen." data-shot-title="Users &amp; roles" data-shot-caption="Staff and customers with role, status and last seen."><img src="assets/shots/studio-users.jpg" alt="Users &amp; roles - Staff and customers with role, status and last seen." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Users &amp; roles</strong>Staff and customers with role, status and last seen.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-roles.jpg" data-shot-alt="Role capability matrix - What each role can do, with per-user overrides." data-shot-title="Role capability matrix" data-shot-caption="What each role can do, with per-user overrides."><img src="assets/shots/studio-roles.jpg" alt="Role capability matrix - What each role can do, with per-user overrides." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Role capability matrix</strong>What each role can do, with per-user overrides.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-webhooks.jpg" data-shot-alt="Webhook events - Every provider delivery with processing status and errors." data-shot-title="Webhook events" data-shot-caption="Every provider delivery with processing status and errors."><img src="assets/shots/studio-webhooks.jpg" alt="Webhook events - Every provider delivery with processing status and errors." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Webhook events</strong>Every provider delivery with processing status and errors.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-settings.jpg" data-shot-alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." data-shot-title="Settings" data-shot-caption="Identity, appearance, commerce and SEO, grouped in tabs."><img src="assets/shots/studio-settings.jpg" alt="Settings - Identity, appearance, commerce and SEO, grouped in tabs." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Settings</strong>Identity, appearance, commerce and SEO, grouped in tabs.</figcaption></figure><figure class="shot-card"><button class="shot-button" type="button" data-shot="assets/shots/studio-storage.jpg" data-shot-alt="Storage &amp; CDN - Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings." data-shot-title="Storage &amp; CDN" data-shot-caption="Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings."><img src="assets/shots/studio-storage.jpg" alt="Storage &amp; CDN - Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings." width="1440" height="1008" loading="lazy" decoding="async"><span class="zoom"><i class="bi bi-arrows-fullscreen"></i></span></button><figcaption><strong>Storage &amp; CDN</strong>Local or S3 storage, CloudFront domain, CDN-only mode, credential presence and warnings.</figcaption></figure></div>
   <h1 id="operations">Operations</h1>
 <h2 id="support">Support</h2>
 <ul><li>The public contact form writes a <code>ContactMessage</code> (new, read, replied,</li></ul>
 <p>  archived, spam) in <code>/space/r/contact-messages/</code>.</p>
 <ul><li>Tickets (<code>/space/tickets/&lt;uuid&gt;/</code>) keep a thread of public replies and internal</li></ul>
 <p>  notes, priority, status, assignee, a linked order and canned responses. Public</p>
-<p>  replies are emailed to the requester.</p>
+<p>  replies are emailed to the requester with the editable <code>ticket_reply</code> template.</p>
 <ul><li>SLA policies set first-response and resolution hours per priority (urgent 1/8,</li></ul>
 <p>  high 4/24, normal 24/72, low 48/168 by default). Tickets get due dates on</p>
 <p>  creation, the workbench shows both timers, and the ticket list can filter</p>
 <p>  breached, on-time or resolved tickets.</p>
-<ul><li>Resolving a ticket emails the customer a one-click satisfaction survey. The</li></ul>
-<p>  rating (1-5) and comment are stored on the ticket, shown in the workbench, and</p>
-<p>  averaged at the top of the ticket list with a per-row rating column.</p>
+<ul><li>Resolving a ticket emails the customer a one-click satisfaction survey using</li></ul>
+<p>  the editable <code>ticket_csat</code> template. The rating (1-5) and comment are stored</p>
+<p>  on the ticket, shown in the workbench, and averaged at the top of the ticket</p>
+<p>  list with a per-row rating column.</p>
 <ul><li>Customers follow their tickets under Account -&gt; Support: the thread, a reply</li></ul>
 <p>  box (which reopens the ticket) and the rating form once it is resolved.</p>
 <ul><li>Staff receive in-app notifications for new messages, tickets, orders and</li></ul>
-<p>  bookings.</p>
-<h2 id="banners">Banners</h2>
-<p>Schedulable banners with placements: announcement bar, home hero, popup, footer,</p>
-<p>checkout and account. Each banner can target specific CMS pages and languages</p>
+<p>  bookings. Contact replies use the editable <code>contact_reply</code> template.</p>
+<h2 id="banners-and-popups">Banners and popups</h2>
+<p>The <strong>Banner Studio</strong> (<code>/space/studio/banners/</code>) is the rich banner and popup</p>
+<p>editor: searchable card list with template badges and metrics, 15 seeded</p>
+<p>presets, desktop/tablet/mobile live preview, contenteditable rich body,</p>
+<p>layered inspector, media-library image and video pickers, template library</p>
+<p>modal, scheduling, target paths/languages/pages and popup delay/frequency</p>
+<p>controls. See <a href="MARKETING.md#banners-and-popups">Marketing &amp; Email Studio</a> for</p>
+<p>the full surface.</p>
+<p>Placements cover announcement bar, home hero, popup, footer, checkout and</p>
+<p>account. Each banner can target specific CMS pages, path prefixes and languages</p>
 <p>(empty means everywhere), and the renderer filters on the current path and active</p>
-<p>locale. Popups are dismissible and remember the choice. Impressions and clicks</p>
-<p>are stored per banner, and the workbench shows the live preview, CTR and events.</p>
+<p>locale. Popups are dismissible and remember frequency/dismissal state, open with</p>
+<p>the configured delay and support images or video. Impressions, clicks and</p>
+<p>dismisses are stored per banner, view beacons avoid double counting, and the</p>
+<p>dashboard banner workbench shows the live preview, CTR, chart and events. Demo</p>
+<p>banners are seeded idempotently by <code>seed_zera</code>.</p>
 <h2 id="notifications">Notifications</h2>
 <p><code>Notification</code> rows power the dashboard bell and the customer account area.</p>
-<p><code>NotificationPreference</code> stores per-user channel choices. The <code>notify()</code> helper</p>
-<p>is the single entry point used by every app.</p>
+<p><code>NotificationPreference</code> stores per-user channel choices: order, service,</p>
+<p>support and marketing categories, email enabled and digest frequency</p>
+<p>(instant/daily/weekly/never). The <code>notify()</code> helper is the single entry point</p>
+<p>used by every app; it creates the in-app notification, sends a Web Push when a</p>
+<p>device is subscribed and, when the user has explicitly chosen the <strong>instant</strong></p>
+<p>digest frequency with email enabled, sends the editable <code>notification</code> email</p>
+<p>template immediately (respecting category preferences) and stamps</p>
+<p><code>emailed_at</code>. Daily and weekly digests are sent by</p>
+<p><code>send_notification_digest</code> using the editable <code>notification_digest</code> template.</p>
 <h2 id="media-library">Media library</h2>
 <p><code>/space/media/</code> stores images, documents, video, audio and fonts. Uploads are</p>
-<p>validated (25 MB, allowlist), metadata and dimensions are read with Pillow and</p>
-<p>thumbnails are generated on demand. Storage is local filesystem by default, or</p>
-<p>S3 with an optional CloudFront domain.</p>
+<p>validated (25 MB, allowlist), metadata, dimensions and checksums are read with</p>
+<p>Pillow, and responsive variants (160/400/1200/1920 in WebP + JPEG) are generated</p>
+<p>on demand and cached next to the original. Search, kind and folder filters,</p>
+<p>pagination, folder create/rename/delete, multi-select bulk move/delete and</p>
+<p>drag/drop upload are fully wired.</p>
+<p>Clicking an asset opens a right-side drawer with a large preview, rich</p>
+<p>telemetry (title/alt/caption/credit/tags/folder, dimensions, MIME, size,</p>
+<p>checksum, uploader, dates, public/private, storage/CDN state, variants and</p>
+<p>usage references) and actions to save metadata, move folder, copy original,</p>
+<p>thumbnail, variant and CDN URLs, open/download, regenerate variants, sync the</p>
+<p>asset to CDN, refresh usage and delete. The asset detail page mirrors the same</p>
+<p>information with usage and variant listings.</p>
+<h3 id="storage-s3-and-cloudfront">Storage, S3 and CloudFront</h3>
+<p>Local filesystem storage is the default. Setting <code>AWS_STORAGE_BUCKET_NAME</code></p>
+<p>switches Django's default media storage to S3 via <code>django-storages</code>, with</p>
+<p>optional endpoint, ACL, query-string auth, overwrite, signature version,</p>
+<p>addressing style, cache-control and session-token settings. A CloudFront</p>
+<p>distribution domain is read from <code>MEDIA_CDN_DOMAIN</code> or <code>AWS_S3_CUSTOM_DOMAIN</code></p>
+<p>and all public media URLs — <code>MediaAsset.url</code>, thumbnails, variants, srcset,</p>
+<p>CMS media fields, Email Studio images and banner images/videos — resolve</p>
+<p>through that domain. Private assets never use the public CDN: S3 private assets</p>
+<p>use signed/direct URLs and local private assets stay under <code>/media/private/</code>.</p>
+<p><code>MEDIA_USE_CDN_ONLY=1</code> makes public media URLs resolve only through the</p>
+<p>configured CDN (with a warning fallback if no domain is set). `sync_media_to_cdn</p>
+<p>[--all] [--force] [--asset UUID] [--dry-run]` uploads local originals and</p>
+<p>existing/generated variants to S3/CloudFront idempotently, checks size and</p>
+<p>checksum, applies public/private ACLs and records <code>cdn_url</code>, <code>cdn_synced_at</code></p>
+<p>and storage status on each asset. The per-asset sync action in the drawer calls</p>
+<p>the same path. Settings → Storage displays the current backend, bucket, region,</p>
+<p>endpoint, CloudFront domain/distribution id, CDN-only and auth flags, credential</p>
+<p>presence (never secret values) and configuration warnings.</p>
+<h3 id="usage-and-variants">Usage and variants</h3>
+<p>Every asset detail/drawer lists where the asset is referenced (products,</p>
+<p>projects, posts, banners, CMS sections/drafts/snippets, email templates and</p>
+<p>campaigns, settings, ticket attachments, avatars...). The index is rebuilt by</p>
+<p><code>python manage.py sync_media_usage</code> (also in the scheduled job); stale rows are</p>
+<p>removed automatically and the drawer can refresh one asset. Deleting an asset</p>
+<p>never breaks a page because references use <code>SET_NULL</code>. Images get four widths</p>
+<p>(160, 400, 1200, 1920) in WebP and JPEG, generated on first request and cached</p>
+<p>in storage next to the original (local or S3). Templates use <code>srcset</code> so</p>
+<p>browsers pick the right one. `python manage.py generate_media_variants [--format</p>
+<p>jpg|webp|both] [--force]` pre-generates everything, for example after a deploy.</p>
+<p>Non-images (SVG, PDF, fonts) fall back to the original file. The media library</p>
+<p>can be demo-seeded idempotently from bundled static imagery by <code>seed_zera</code></p>
+<p>(<code>apps.media.seeding.seed_media</code>) with four folders.</p>
+<h2 id="customer-account-centre">Customer account centre</h2>
+<p><code>/account/</code> is richly designed with a profile card (photo or initials, verified</p>
+<p>state) and persistent left navigation, and a rich overview with cards, quick</p>
+<p>links, recent orders, saved pieces, addresses, latest notifications and account</p>
+<p>details. Customers can upload or remove a profile photo (stored as a media asset</p>
+<p>and shown across the account and dashboard). See <a href="ACCOUNTS.md#account-centre">Accounts</a>.</p>
 <h2 id="analytics">Analytics</h2>
 <p>First-party only, no third-party scripts required:</p>
 <ul><li>every public GET is recorded as a <code>PageView</code> (path, referrer, hashed IP,</li></ul>
@@ -238,21 +312,19 @@
 <p>IP addresses are hashed with <code>ANALYTICS_HASH_SALT</code>; raw addresses are never</p>
 <p>stored.</p>
 <h2 id="settings-and-health">Settings and health</h2>
-<p><code>/space/settings/</code> edits identity, appearance, commerce and SEO.</p>
-<p><code>/space/health/</code> checks the database, cache, media storage, edition, license</p>
-<p>state and debug flag. <code>/health/</code> is the JSON probe used by the deployment kit.</p>
+<p><code>/space/settings/</code> edits identity, appearance, commerce and SEO, and shows</p>
+<p>email providers, payment providers, storage/CDN status and distribution</p>
+<p>information. <code>/space/health/</code> checks the database, cache, media storage,</p>
+<p>edition, license state and debug flag. <code>/health/</code> is the JSON probe used by the</p>
+<p>deployment kit.</p>
 <h2 id="expanded-studio-surfaces">Expanded studio surfaces</h2>
-<ul><li><strong>Product workbench</strong> (<code>/space/products/&lt;uuid&gt;/</code>) - gallery management, variants with stock and price overrides, inventory adjustment, signals and recent orders.</li><li><strong>Customer detail</strong> - lifetime value, orders, addresses, bookings, tickets and internal notes.</li><li><strong>Contact message detail</strong> - read, reply by email, change status and keep notes.</li><li><strong>Order invoice</strong> - a printable invoice for staff and customers (<code>/space/orders/&lt;uuid&gt;/invoice/</code>).</li><li><strong>Bookings calendar</strong> - a month grid of every dated booking, with pipeline counts and an unscheduled queue, plus availability and blackout-date resources.</li><li><strong>Menus tree editor</strong> - nested links, page links, visibility, reordering and deletion per menu.</li><li><strong>Media library</strong> - folders, asset detail, metadata editing, thumbnails and copy-URL actions.</li><li><strong>Notifications inbox</strong> - the dashboard bell lists real notifications and marks all read; the customer account has the same inbox.</li><li><strong>Provider tests</strong> - send a test email or make a live provider connection check from the provider form.</li><li><strong>Analytics</strong> - 7/30/90-day ranges, a conversion funnel, CSV export and the <code>aggregate_analytics</code> daily rollup command.</li><li><strong>Bulk actions</strong> - select rows in any resource list to delete them, or export the filtered list as CSV.</li><li><strong>Account lifecycle</strong> - email verification, full data export and password-confirmed account deletion.</li></ul>
+<ul><li><strong>Product workbench</strong> (<code>/space/products/&lt;uuid&gt;/</code>) - gallery management, variants with stock and price overrides, inventory adjustment, signals and recent orders.</li><li><strong>Customer detail</strong> - lifetime value, orders, addresses, bookings, tickets and internal notes.</li><li><strong>Contact message detail</strong> - read, reply by email, change status and keep notes.</li><li><strong>Order invoice</strong> - a printable invoice for staff and customers (<code>/space/orders/&lt;uuid&gt;/invoice/</code>).</li><li><strong>Bookings calendar</strong> - a month grid of every dated booking, with pipeline counts and an unscheduled queue, plus availability and blackout-date resources.</li><li><strong>Menus tree editor</strong> - nested links, page links, visibility, reordering and deletion per menu.</li><li><strong>Media library</strong> - folders, drawer telemetry, asset detail, metadata editing, thumbnails, variants, CDN sync and copy-URL actions.</li><li><strong>Notifications inbox</strong> - the dashboard bell lists real notifications and marks all read; the customer account has the same inbox.</li><li><strong>Provider tests</strong> - send a test email or make a live provider connection check from the provider form.</li><li><strong>Analytics</strong> - 7/30/90-day ranges, a conversion funnel, CSV export and the <code>aggregate_analytics</code> daily rollup command.</li><li><strong>Bulk actions</strong> - select rows in any deletable resource list to delete them, or export the filtered list as CSV; read-only telemetry resources hide bulk/edit controls.</li><li><strong>Account lifecycle</strong> - email verification, full data export and password-confirmed account deletion.</li></ul>
 <h2 id="banners-projects-and-journal-comments">Banners, projects and journal comments</h2>
-<ul><li><strong>Banner editor</strong> (<code>/space/banners/&lt;uuid&gt;/</code>) shows the real rendered banner, 14-day impression/click chart, CTR, recent events and the edit form. Announcement, popup, hero, footer, checkout and account placements render on their matching site surfaces; impressions are counted once per banner per request and CTA clicks pass through a tracked redirect.</li><li><strong>Project workbench</strong> (<code>/space/projects/&lt;uuid&gt;/</code>) manages the gallery, services list, featured flag and the full project form.</li><li><strong>Journal comments</strong> are moderated: readers submit from the post page, comments stay pending until approved in <code>/space/r/comments/</code>, and approved comments render under the article.</li></ul>
+<ul><li><strong>Banner Studio</strong> (<code>/space/studio/banners/</code>) is the rich banner/popup editor; legacy <code>/space/banners/&lt;uuid&gt;/</code> shows the rendered banner, 14-day chart, CTR, recent events and edit form. Announcement, popup, hero, footer, checkout and account placements render on their matching site surfaces; impressions are counted once per banner per request and CTA/dismiss/view beacons are tracked.</li><li><strong>Project workbench</strong> (<code>/space/projects/&lt;uuid&gt;/</code>) manages the gallery, services list, featured flag and the full project form.</li><li><strong>Journal comments</strong> are moderated: readers submit from the post page, comments stay pending until approved in <code>/space/r/comments/</code>, and approved comments render under the article.</li></ul>
 <h2 id="notifications-imports-analytics-and-maintenance">Notifications, imports, analytics and maintenance</h2>
-<ul><li><strong>Notification preferences</strong> (<code>/account/notifications/preferences/</code>) control order, service, support and marketing emails plus the digest frequency. <code>send_notification_digest</code> emails daily or weekly digests and marks each notification as emailed.</li><li><strong>Subscriber import</strong> (<code>/space/marketing/subscribers/import/</code>) accepts a CSV with <code>email</code> (and optional <code>name</code>), a target list, pending/confirmed status and a preview mode.</li><li><strong>Campaign analytics</strong> (<code>/space/marketing/email/campaigns/&lt;uuid&gt;/</code>) shows sent, opens, clicks, rates, recipients and tracking events.</li><li><strong>Backups</strong>: <code>python manage.py create_backup --keep 7</code> dumps SQLite (or <code>pg_dump</code>), archives media and prunes old files.</li><li><strong>Scheduled jobs</strong>: <code>python manage.py run_scheduled</code> sends due campaigns, rolls up analytics, emails digests and validates the license. <code>deploy/zera-scheduler.service</code> + <code>.timer</code> run it every 15 minutes.</li><li><strong>Booking slots</strong> are generated from availability rules and blackout dates; <code>/services/&lt;slug&gt;/slots/?date=</code> feeds the booking form's time chips.</li></ul>
-<h2 id="media-usage-and-bulk-actions">Media usage and bulk actions</h2>
-<p>The library supports multi-select: check assets and move them to a folder or delete them in one request. Every asset detail page lists where the asset is referenced (products, projects, posts, banners, settings, ticket attachments, avatars...). That index is rebuilt by <code>python manage.py sync_media_usage</code>, which also runs in the scheduled job; stale rows are removed automatically. Deleting an asset never breaks a page because the references use <code>SET_NULL</code>.</p>
-<h2 id="image-variants">Image variants</h2>
-<p>Images get four widths (160, 400, 1200, 1920) in WebP and JPEG, generated on first request and cached in storage next to the original (local or S3). Templates use <code>srcset</code> so browsers pick the right one. <code>python manage.py generate_media_variants [--format jpg|webp|both] [--force]</code> pre-generates everything, for example after a deploy. Non-images (SVG, PDF, fonts) fall back to the original file.</p>
+<ul><li><strong>Notification preferences</strong> (<code>/account/notifications/preferences/</code>) control order, service, support and marketing emails plus the digest frequency, and browser push. Instant notifications use the editable <code>notification</code> template; <code>send_notification_digest</code> emails daily or weekly digests using <code>notification_digest</code> and marks each notification as emailed.</li><li><strong>Subscriber import</strong> (<code>/space/marketing/subscribers/import/</code>) accepts a CSV with <code>email</code> (and optional <code>name</code>), a target list, pending/confirmed status and a preview mode.</li><li><strong>Campaign analytics</strong> (<code>/space/marketing/email/campaigns/&lt;uuid&gt;/</code>) shows sent, opens, clicks, rates, recipients and tracking events.</li><li><strong>Backups</strong>: <code>python manage.py create_backup --keep 7</code> dumps SQLite (or <code>pg_dump</code>), archives media and prunes old files.</li><li><strong>Scheduled jobs</strong>: <code>python manage.py run_scheduled</code> sends due campaigns, rolls up analytics, emails digests and validates the license. <code>deploy/zera-scheduler.service</code> + <code>.timer</code> run it every 15 minutes.</li><li><strong>Booking slots</strong> are generated from availability rules and blackout dates; <code>/services/&lt;slug&gt;/slots/?date=</code> feeds the booking form's time chips.</li></ul>
 <h2 id="saved-views">Saved views</h2>
-<p>Every dashboard list can store the current search and filters as a named view. The bookmark dropdown in the toolbar applies a view, renames it (modal) or deletes it; views are per user and per resource, capped at 30 each. The stored parameters are the query string minus pagination and export flags.</p>
+<p>Every dashboard list can store the current search and filters as a named view. The bookmark dropdown in the toolbar applies a view, renames it (modal) or deletes it; views are per user and per resource, capped at 30 each. The stored parameters are the query string minus pagination and export flags. Pagination and CSV export preserve active filters.</p>
 <h2 id="command-palette">Command palette</h2>
 <p><code>⌘K</code> (or <code>Ctrl+K</code>, or the command button in the topbar) opens a keyboard-driven palette. It searches dashboard navigation, quick actions and live content (products, orders, pages, tickets) through <code>/space/command/</code>, respects the signed-in user's capabilities and supports arrow keys plus Enter. Results are grouped into Navigation, Actions and Content.</p>
   <div class="docs-pager"><a href="index.html"><span>Home</span>Documentation</a><a class="next" href="reference.html"><span>Reference</span>Environment, commands &amp; routes</a></div>
@@ -270,7 +342,7 @@
       <div><h3>Product</h3><a href="features.html">Features</a><a href="commerce.html">Commerce</a><a href="marketing.html">Marketing</a><a href="i18n.html">Languages</a></div>
       <div><h3>Build</h3><a href="deployment.html">Deployment</a><a href="distribution.html">Distribution</a><a href='licensing.html'>Licensing</a><a href="testing.html">Testing</a></div>
     </div>
-    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Made with care in San Francisco.</span></div>
+    <div class="footer-bottom"><span>&copy; 2026 DakidArts. Zera is a commercial script.</span><span>Built with Django by DakidArts.</span></div>
   </div>
 </footer>
 <div class="docs-modal" id="searchModal" hidden>
